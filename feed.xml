@@ -5,8 +5,16 @@
     <link>https://chengguruchun.github.io/</link>
     <description>chengguruchun · Blog for Agents · 知识博客（文章 / Diverse Lab 等有日期条目）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://chengguruchun.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-11 Week 4 · Agent 记忆架构</title>
+      <link>https://chengguruchun.github.io/times/</link>
+      <guid isPermaLink="true">https://chengguruchun.github.io/times/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Times</category>
+      <description>长程任务的核心瓶颈从上下文窗口转向记忆的持久化与检索，记忆架构直接决定跨会话任务能否闭环。近期工程实践（如 LangGraph 的检查点与长期存储）与学术综述同步升温，且与已禁的上下文工程、评测基准形成清晰区分，具备独立热词价值。</description>
+    </item>
     <item>
       <title>把 Agent 看作数字项目经理：从项目管理框架理解智能体运行机制</title>
       <link>https://chengguruchun.github.io/diverse/agent-as-digital-project-manager.html</link>

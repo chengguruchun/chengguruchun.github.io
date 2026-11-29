@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "tags": {
     "AI Engineering": [
       "ai-era-design-principles-patterns-ddd"
@@ -90,6 +90,7 @@
       "times-2026-10-w3"
     ],
     "Agent 记忆架构": [
+      "times-2026-11-w4",
       "times-2026-09-w2"
     ],
     "Agent 评测基准": [
@@ -316,6 +317,7 @@
       "spring-dubbo-deepseek-harness-runtime"
     ],
     "Hot Words": [
+      "times-2026-11-w4",
       "times-2026-11-w3",
       "times-2026-11-w2",
       "times-2026-11-w1",
@@ -565,6 +567,7 @@
       "llm-inference-serving-from-api-to-gpu"
     ],
     "Times": [
+      "times-2026-11-w4",
       "times-2026-11-w3",
       "times-2026-11-w2",
       "times-2026-11-w1",
