@@ -1,13 +1,13 @@
 {
-  "runId": "knowledge-2026-11-W4-20261122T094129Z",
-  "period": "2026-11-W4",
+  "runId": "knowledge-2026-11-W5-20261129T101611Z",
+  "period": "2026-11-W5",
   "phase": "checked",
   "verdict": "ok",
-  "startedAt": "2026-11-22T09:41:30Z",
-  "finishedAt": "2026-11-22T09:41:30Z",
+  "startedAt": "2026-11-29T10:16:12Z",
+  "finishedAt": "2026-11-29T10:16:12Z",
   "input": {
     "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week",
-    "as_of": "2026-11-22"
+    "as_of": "2026-11-29"
   },
   "gates": {
     "surfaces": "pass",
