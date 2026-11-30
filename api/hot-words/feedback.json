@@ -1,8 +1,8 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-11-24T00:33:25Z",
-  "period": "2026-11-W4",
-  "word": "Agent 记忆架构",
+  "generated": "2026-11-30T09:30:42Z",
+  "period": "2026-11-W5",
+  "word": "Agent 记忆污染",
   "signals": {
     "visits": {
       "site": null,
@@ -19,41 +19,70 @@
       "note": "可后续接入 GitHub Issues 留言。"
     },
     "citations": {
-      "count": 4,
+      "count": 2,
       "note": "根据 catalog/index 中标题、摘要、标签是否出现该词估算。"
     }
   },
   "lastRun": {
-    "runId": "hot-words-2026-11-W4-20261124T003325Z",
-    "phase": "skipped",
+    "runId": "hot-words-2026-11-W5-20261130T093029Z",
+    "phase": "applied",
     "gates": {
-      "schema": "skip",
+      "schema": "pass",
       "duplicate": "pass",
-      "editorial": "skip",
-      "evidence": "skip",
-      "relevance": "skip",
-      "consistency": "skip"
+      "editorial": "pass",
+      "evidence": "pass",
+      "relevance": "pass",
+      "consistency": "pass"
     },
-    "evidenceCount": 0,
+    "evidenceCount": 15,
     "publish": {},
-    "error": "Period 2026-11-W4 already published (Agent 记忆架构); skip apply/push (pass force=true to override)"
+    "error": null
   },
   "learnHints": {
     "recentWords": [
+      "2026-11-W5: Agent 记忆污染",
       "2026-11-W4: Agent 记忆架构",
       "2026-11-W3: Agent 长程任务",
       "2026-11-W2: Agent 上下文工程",
       "2026-11-W1: Agent 评测基准",
       "2026-10-W4: Agent 协议标准化",
       "2026-10-W3: Agent 工具调用可靠性",
-      "2026-10-W2: Agent Sandboxing",
-      "2026-10-W1: Agent Observability"
+      "2026-10-W2: Agent Sandboxing"
     ],
-    "rejectedCandidates": [],
-    "prefer": "下一轮务必补齐结构化证据（title/url/claim）；先有来源，再谈热度。",
-    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。"
+    "rejectedCandidates": [
+      {
+        "word": "Agent 记忆压缩",
+        "reason": "not_chosen",
+        "notes": "聚焦记忆的压缩/摘要/整合机制，是记忆架构的工程子问题而非重复词。"
+      },
+      {
+        "word": "Agent 记忆检索",
+        "reason": "not_chosen",
+        "notes": "检索侧排序与遗忘策略，可与记忆架构区分但保持连续性。"
+      },
+      {
+        "word": "Agent 记忆基准",
+        "reason": "not_chosen",
+        "notes": "评测维度，避开已用过的泛化评测基准词，聚焦记忆专属度量。"
+      },
+      {
+        "word": "Agent 记忆遗忘",
+        "reason": "not_chosen",
+        "notes": "遗忘/淘汰策略与合规删除，工程上独立于架构本身。"
+      }
+    ],
+    "prefer": "优先选能落到本站软件 / 系统 / Agent 主线的词，并带至少一条可点开的 https 证据。",
+    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 记忆压缩、Agent 记忆检索、Agent 记忆基准、Agent 记忆遗忘。"
   },
   "recentRuns": [
+    {
+      "runId": "hot-words-2026-11-W5-20261130T093029Z",
+      "period": "2026-11-W5",
+      "phase": "applied",
+      "word": "Agent 记忆污染",
+      "finishedAt": "2026-11-30T09:30:42Z",
+      "path": "/api/hot-words/runs/hot-words-2026-11-W5-20261130T093029Z.json"
+    },
     {
       "runId": "hot-words-2026-11-W4-20261124T003325Z",
       "period": "2026-11-W4",
@@ -125,14 +154,6 @@
       "word": "Agent 协议标准化",
       "finishedAt": "2026-10-26T19:00:05Z",
       "path": "/api/hot-words/runs/hot-words-2026-10-W4-20261026T190005Z.json"
-    },
-    {
-      "runId": "hot-words-2026-10-W4-20261026T054844Z",
-      "period": "2026-10-W4",
-      "phase": "published",
-      "word": "Agent 协议标准化",
-      "finishedAt": "2026-10-26T05:48:56Z",
-      "path": "/api/hot-words/runs/hot-words-2026-10-W4-20261026T054844Z.json"
     }
   ],
   "endpoints": {

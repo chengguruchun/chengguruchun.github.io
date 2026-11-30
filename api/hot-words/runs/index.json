@@ -1,7 +1,15 @@
 {
   "name": "Hot Words run index",
-  "generated": "2026-11-24T00:33:25Z",
+  "generated": "2026-11-30T09:30:42Z",
   "items": [
+    {
+      "runId": "hot-words-2026-11-W5-20261130T093029Z",
+      "period": "2026-11-W5",
+      "phase": "applied",
+      "word": "Agent 记忆污染",
+      "finishedAt": "2026-11-30T09:30:42Z",
+      "path": "/api/hot-words/runs/hot-words-2026-11-W5-20261130T093029Z.json"
+    },
     {
       "runId": "hot-words-2026-11-W4-20261124T003325Z",
       "period": "2026-11-W4",

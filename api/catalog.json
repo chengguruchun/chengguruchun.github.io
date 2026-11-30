@@ -3,7 +3,7 @@
   "skill": "/SKILL.md",
   "product": "/PRODUCT.md",
   "llms": "/llms.txt",
-  "generated": "2026-11-29T10:16:12Z",
+  "generated": "2026-11-30T09:30:42Z",
   "base_url": "https://chengguruchun.github.io",
   "items": [
     {
@@ -1541,6 +1541,22 @@
       },
       "name": "物理学 × 生态学：对复杂系统的一个思考",
       "desc": "物理学看规律，生态学看关系与反馈；综合二者，才能理解 LLM 与多 Agent 如何逼近 Complex System Engineering。"
+    },
+    {
+      "id": "times-2026-11-w5",
+      "type": "Times",
+      "title": "2026-11 Week 5 · Agent 记忆污染",
+      "excerpt": "记忆架构讨论已进入落地阶段，真正的工程痛点正从“怎么存”转向“存进去的东西可不可信”。AgentPoison 等工作证明，少量投毒记忆即可跨会话劫持智能体决策，而持久化写入普遍缺少校验与溯源。把本周热词落在记忆污染，既延续记忆主线，又切中安全与数据治理这一尚未被充分覆盖的空白。",
+      "url": "/times/",
+      "date": "2026-11-30",
+      "tags": [
+        "Times",
+        "Hot Words",
+        "Agent 记忆污染"
+      ],
+      "markdown": "/content/times/2026-11-w5.md",
+      "period": "2026-11-W5",
+      "word": "Agent 记忆污染"
     },
     {
       "id": "times-2026-11-w4",

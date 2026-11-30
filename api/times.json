@@ -7,9 +7,20 @@
     "meaning": "Nth 7-day block of the calendar month in Asia/Shanghai (days 1–7 = W1, 8–14 = W2, …). Not an ISO 8601 week number.",
     "timezone": "Asia/Shanghai"
   },
-  "current": "2026-11-W4",
-  "updated": "2026-11-23",
+  "current": "2026-11-W5",
+  "updated": "2026-11-30",
   "issues": [
+    {
+      "id": "times-2026-11-w5",
+      "period": "2026-11-W5",
+      "cadence": "weekly",
+      "word": "Agent 记忆污染",
+      "title": "2026-11 Week 5 · Agent 记忆污染",
+      "why": "记忆架构讨论已进入落地阶段，真正的工程痛点正从“怎么存”转向“存进去的东西可不可信”。AgentPoison 等工作证明，少量投毒记忆即可跨会话劫持智能体决策，而持久化写入普遍缺少校验与溯源。把本周热词落在记忆污染，既延续记忆主线，又切中安全与数据治理这一尚未被充分覆盖的空白。",
+      "date": "2026-11-30",
+      "url": "/times/",
+      "markdown": "/content/times/2026-11-w5.md"
+    },
     {
       "id": "times-2026-11-w4",
       "period": "2026-11-W4",
@@ -157,5 +168,5 @@
       "slug": "2026-09-w1"
     }
   ],
-  "currentProposalHash": "60b2ba94d9251289"
+  "currentProposalHash": "ba5161369a1ec6b3"
 }
