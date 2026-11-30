@@ -1,9 +1,9 @@
 {
   "runId": "hot-words-2026-11-W5-20261130T093029Z",
   "period": "2026-11-W5",
-  "phase": "applied",
+  "phase": "published",
   "startedAt": "2026-11-30T09:30:29Z",
-  "finishedAt": "2026-11-30T09:30:42Z",
+  "finishedAt": "2026-11-30T09:30:45Z",
   "input": {
     "currentWord": "Agent 记忆架构",
     "recentHistory": [
@@ -186,6 +186,11 @@
       "gate": "pass"
     }
   },
-  "publish": {},
+  "publish": {
+    "commit": "8873d05f4f559724be3724abc272bb076432a7bc",
+    "url": "https://chengguruchun.github.io/times/",
+    "mode": "autonomous",
+    "periodScheme": "YYYY-MM-WN month block, not ISO week"
+  },
   "error": null
 }
