@@ -1,7 +1,7 @@
 {
   "name": "AI Knowledge Lab · Knowledge registry",
-  "generated": "2026-11-29T10:16:12Z",
-  "as_of": "2026-11-29",
+  "generated": "2026-12-06T09:47:56Z",
+  "as_of": "2026-12-06",
   "criteria": "/api/knowledge-criteria.json",
   "criteria_version": "2026-09-16.2",
   "loop": "/KNOWLEDGE_LOOP.md",
@@ -9,13 +9,15 @@
     "Times"
   ],
   "counts": {
-    "fresh": 45,
-    "stale": 0,
+    "fresh": 44,
+    "stale": 1,
     "changed": 0,
     "contested": 0,
     "archived": 0
   },
-  "due": [],
+  "due": [
+    "k8s-to-agent-control-plane"
+  ],
   "items": [
     {
       "id": "agent-as-digital-project-manager",
@@ -1288,11 +1290,11 @@
       "published_date": "2026-09-06",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/k8s-to-agent-control-plane.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-06",
         "next_review": "2026-12-05",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,

@@ -940,11 +940,11 @@
       "contribution": "extension",
       "thought_id": "thought-k8s-agent-control-plane",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-06",
         "next_review": "2026-12-05",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
