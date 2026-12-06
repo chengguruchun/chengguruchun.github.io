@@ -1,0 +1,73 @@
+{
+  "runId": "knowledge-2026-12-W1-20261206T101601Z",
+  "period": "2026-12-W1",
+  "phase": "needs_review",
+  "verdict": "needs_review",
+  "startedAt": "2026-12-06T10:16:02Z",
+  "finishedAt": "2026-12-06T10:16:02Z",
+  "input": {
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week",
+    "as_of": "2026-12-06"
+  },
+  "gates": {
+    "surfaces": "pass",
+    "coverage": "pass",
+    "times_excluded": "pass",
+    "cadence": "pass",
+    "due": "info"
+  },
+  "checks": [
+    {
+      "gate": "surfaces",
+      "ok": true,
+      "hard": true,
+      "detail": "criteria + knowledge.json present"
+    },
+    {
+      "gate": "coverage",
+      "ok": true,
+      "hard": true,
+      "detail": "all catalog Articles/Diverse are in the registry"
+    },
+    {
+      "gate": "times_excluded",
+      "ok": true,
+      "hard": true,
+      "detail": "Times/Hot Words excluded from lifecycle"
+    },
+    {
+      "gate": "cadence",
+      "ok": true,
+      "hard": true,
+      "detail": "every item has next_review"
+    },
+    {
+      "gate": "due",
+      "ok": false,
+      "hard": false,
+      "detail": "1 item(s) need review"
+    }
+  ],
+  "due": [
+    "k8s-to-agent-control-plane"
+  ],
+  "stale": [
+    "k8s-to-agent-control-plane"
+  ],
+  "changed": [],
+  "contested": [],
+  "summary": {
+    "items": 45,
+    "due": 1,
+    "stale": 1,
+    "changed": 0,
+    "contested": 0,
+    "fail": 0
+  },
+  "criteria": "/api/knowledge-criteria.json",
+  "registry": "/api/knowledge.json",
+  "publish": {
+    "url": "https://chengguruchun.github.io/api/knowledge/runs/latest.json"
+  },
+  "error": null
+}

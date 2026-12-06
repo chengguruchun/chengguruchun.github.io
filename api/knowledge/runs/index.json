@@ -1,7 +1,15 @@
 {
   "name": "Knowledge lifecycle run index",
-  "generated": "2026-11-29T10:16:12Z",
+  "generated": "2026-12-06T10:16:02Z",
   "items": [
+    {
+      "runId": "knowledge-2026-12-W1-20261206T101601Z",
+      "period": "2026-12-W1",
+      "phase": "needs_review",
+      "due": 1,
+      "finishedAt": "2026-12-06T10:16:02Z",
+      "path": "/api/knowledge/runs/knowledge-2026-12-W1-20261206T101601Z.json"
+    },
     {
       "runId": "knowledge-2026-11-W5-20261129T101611Z",
       "period": "2026-11-W5",

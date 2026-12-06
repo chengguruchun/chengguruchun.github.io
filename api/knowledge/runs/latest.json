@@ -1,20 +1,20 @@
 {
-  "runId": "knowledge-2026-11-W5-20261129T101611Z",
-  "period": "2026-11-W5",
-  "phase": "checked",
-  "verdict": "ok",
-  "startedAt": "2026-11-29T10:16:12Z",
-  "finishedAt": "2026-11-29T10:16:12Z",
+  "runId": "knowledge-2026-12-W1-20261206T101601Z",
+  "period": "2026-12-W1",
+  "phase": "needs_review",
+  "verdict": "needs_review",
+  "startedAt": "2026-12-06T10:16:02Z",
+  "finishedAt": "2026-12-06T10:16:02Z",
   "input": {
     "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week",
-    "as_of": "2026-11-29"
+    "as_of": "2026-12-06"
   },
   "gates": {
     "surfaces": "pass",
     "coverage": "pass",
     "times_excluded": "pass",
     "cadence": "pass",
-    "due": "pass"
+    "due": "info"
   },
   "checks": [
     {
@@ -43,19 +43,23 @@
     },
     {
       "gate": "due",
-      "ok": true,
+      "ok": false,
       "hard": false,
-      "detail": "0 item(s) need review"
+      "detail": "1 item(s) need review"
     }
   ],
-  "due": [],
-  "stale": [],
+  "due": [
+    "k8s-to-agent-control-plane"
+  ],
+  "stale": [
+    "k8s-to-agent-control-plane"
+  ],
   "changed": [],
   "contested": [],
   "summary": {
     "items": 45,
-    "due": 0,
-    "stale": 0,
+    "due": 1,
+    "stale": 1,
     "changed": 0,
     "contested": 0,
     "fail": 0
