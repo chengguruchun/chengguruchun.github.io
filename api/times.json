@@ -7,9 +7,20 @@
     "meaning": "Nth 7-day block of the calendar month in Asia/Shanghai (days 1–7 = W1, 8–14 = W2, …). Not an ISO 8601 week number.",
     "timezone": "Asia/Shanghai"
   },
-  "current": "2026-11-W5",
-  "updated": "2026-11-30",
+  "current": "2026-12-W1",
+  "updated": "2026-12-07",
   "issues": [
+    {
+      "id": "times-2026-12-w1",
+      "period": "2026-12-W1",
+      "cadence": "weekly",
+      "word": "Agent 记忆溯源",
+      "title": "2026-12 Week 1 · Agent 记忆溯源",
+      "why": "记忆污染的核心难点在于错误记忆进入后难以定位来源，溯源把治理从被动清洗转为可审计修复。Zep 的时间知识图谱为每条记忆绑定来源对话与时间戳，LongMemEval 则把来源归因纳入评测，二者构成可落地的工程路径。对本站 Agent 系统主线而言，溯源是写入、版本、去毒各环节的共同底座。",
+      "date": "2026-12-07",
+      "url": "/times/",
+      "markdown": "/content/times/2026-12-w1.md"
+    },
     {
       "id": "times-2026-11-w5",
       "period": "2026-11-W5",
@@ -168,5 +179,5 @@
       "slug": "2026-09-w1"
     }
   ],
-  "currentProposalHash": "ba5161369a1ec6b3"
+  "currentProposalHash": "b03a934bed28e57d"
 }

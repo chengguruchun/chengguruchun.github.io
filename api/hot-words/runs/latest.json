@@ -1,20 +1,20 @@
 {
-  "runId": "hot-words-2026-11-W5-20261130T093029Z",
-  "period": "2026-11-W5",
-  "phase": "published",
-  "startedAt": "2026-11-30T09:30:29Z",
-  "finishedAt": "2026-11-30T09:30:45Z",
+  "runId": "hot-words-2026-12-W1-20261207T093013Z",
+  "period": "2026-12-W1",
+  "phase": "applied",
+  "startedAt": "2026-12-07T09:30:14Z",
+  "finishedAt": "2026-12-07T09:30:20Z",
   "input": {
-    "currentWord": "Agent 记忆架构",
+    "currentWord": "Agent 记忆污染",
     "recentHistory": [
+      "2026-11-W5: Agent 记忆污染",
       "2026-11-W4: Agent 记忆架构",
       "2026-11-W3: Agent 长程任务",
       "2026-11-W2: Agent 上下文工程",
       "2026-11-W1: Agent 评测基准",
       "2026-10-W4: Agent 协议标准化",
       "2026-10-W3: Agent 工具调用可靠性",
-      "2026-10-W2: Agent Sandboxing",
-      "2026-10-W1: Agent Observability"
+      "2026-10-W2: Agent Sandboxing"
     ],
     "force": false,
     "mode": "autonomous",
@@ -22,147 +22,112 @@
     "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
   },
   "proposal": {
-    "word": "Agent 记忆污染",
-    "why": "记忆架构讨论已进入落地阶段，真正的工程痛点正从“怎么存”转向“存进去的东西可不可信”。AgentPoison 等工作证明，少量投毒记忆即可跨会话劫持智能体决策，而持久化写入普遍缺少校验与溯源。把本周热词落在记忆污染，既延续记忆主线，又切中安全与数据治理这一尚未被充分覆盖的空白。",
+    "word": "Agent 记忆溯源",
+    "why": "记忆污染的核心难点在于错误记忆进入后难以定位来源，溯源把治理从被动清洗转为可审计修复。Zep 的时间知识图谱为每条记忆绑定来源对话与时间戳，LongMemEval 则把来源归因纳入评测，二者构成可落地的工程路径。对本站 Agent 系统主线而言，溯源是写入、版本、去毒各环节的共同底座。",
     "candidates": [
       {
-        "word": "Agent 记忆压缩",
+        "word": "Agent 记忆写入策略",
         "evidence": [
           {
-            "title": "MemGPT: Towards LLMs as Operating Systems",
-            "url": "https://arxiv.org/abs/2310.08560",
+            "title": "MemoryOS: Memory Operating System for AI Agents",
+            "url": "https://arxiv.org/abs/2506.06326",
             "sourceType": "paper",
-            "publishedAt": "2023-10-12",
-            "claim": "提出分层记忆与分页式上下文管理，通过压缩/换出旧记忆维持有限上下文窗口内的长期对话能力。"
+            "publishedAt": "2025-06-06",
+            "claim": "提出分层记忆存储与更新管线，讨论何时写入、如何合并新记忆以减少冗余与冲突。"
           },
           {
             "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
             "url": "https://arxiv.org/abs/2504.19413",
             "sourceType": "paper",
             "publishedAt": "2025-04-28",
-            "claim": "用提取-整合-检索管线将对话记忆压缩为可复用事实条目，兼顾准确率与 token 成本。"
-          },
-          {
-            "title": "LangMem SDK for long-term agent memory",
-            "url": "https://blog.langchain.dev/langmem-sdk-launch/",
-            "sourceType": "blog",
-            "publishedAt": "2025-03-17",
-            "claim": "提供记忆提取与摘要压缩接口，支持在运行时对历史记忆做合并与精简。"
+            "claim": "给出抽取-整合-存储的写入流程，对比全量写入与增量更新的成本与准确率。"
           }
         ],
-        "notes": "聚焦记忆的压缩/摘要/整合机制，是记忆架构的工程子问题而非重复词。"
+        "notes": "聚焦记忆的写入/合并/去重环节，是记忆污染的直接上游控制点，可落到本站 Agent 系统实现。"
       },
       {
-        "word": "Agent 记忆检索",
+        "word": "Agent 记忆一致性",
         "evidence": [
-          {
-            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
-            "url": "https://arxiv.org/abs/2304.03442",
-            "sourceType": "paper",
-            "publishedAt": "2023-04-07",
-            "claim": "用重要性、时效性与相关性加权检索记忆流，证明检索策略直接决定智能体行为一致性。"
-          },
           {
             "title": "A-MEM: Agentic Memory for LLM Agents",
             "url": "https://arxiv.org/abs/2502.12110",
             "sourceType": "paper",
             "publishedAt": "2025-02-17",
-            "claim": "构建动态链接的记忆网络，通过关联检索替代扁平向量召回提升多跳记忆访问。"
+            "claim": "通过动态索引与记忆更新维护记忆间关联，讨论新旧记忆冲突与一致性维护。"
           },
           {
-            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
-            "url": "https://arxiv.org/abs/2305.10250",
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "url": "https://arxiv.org/abs/2304.03442",
             "sourceType": "paper",
-            "publishedAt": "2023-05-17",
-            "claim": "引入艾宾浩斯式遗忘曲线调节记忆检索强度，实现随时间衰减的召回机制。"
+            "publishedAt": "2023-04-07",
+            "claim": "记忆流+反思机制中，摘要与检索如何影响记忆一致性，为冲突检测提供参考。"
           }
         ],
-        "notes": "检索侧排序与遗忘策略，可与记忆架构区分但保持连续性。"
+        "notes": "从一致性角度切记忆质量，区别于污染词，强调冲突检测与版本化。"
       },
       {
-        "word": "Agent 记忆污染",
+        "word": "Agent 记忆版本化",
         "evidence": [
-          {
-            "title": "PoisonedRAG: Knowledge Poisoning Attacks to RAG",
-            "url": "https://arxiv.org/abs/2402.07867",
-            "sourceType": "paper",
-            "publishedAt": "2024-02-12",
-            "claim": "少量投毒文本即可操纵检索增强生成结果，说明外部记忆写入缺乏可信校验。"
-          },
-          {
-            "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
-            "url": "https://arxiv.org/abs/2407.12784",
-            "sourceType": "paper",
-            "publishedAt": "2024-07-17",
-            "claim": "通过向智能体长期记忆注入触发样本，可在正常查询下稳定劫持其决策。"
-          },
-          {
-            "title": "Memory injection attacks on LLM agents",
-            "url": "https://simonwillison.net/2025/Jun/22/memory-injection/",
-            "sourceType": "blog",
-            "publishedAt": "2025-06-22",
-            "claim": "讨论持久化记忆被注入恶意指令后跨会话传播的风险与缓解思路。"
-          }
-        ],
-        "notes": "记忆写入安全与污染治理，是新出现的工程风险话题。"
-      },
-      {
-        "word": "Agent 记忆基准",
-        "evidence": [
-          {
-            "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
-            "url": "https://arxiv.org/abs/2410.10813",
-            "sourceType": "paper",
-            "publishedAt": "2024-10-14",
-            "claim": "提出覆盖信息提取、多会话推理与时间推理的长期记忆评测集，揭示现有系统显著差距。"
-          },
-          {
-            "title": "LoCoMo: Evaluating Very Long-Term Conversational Memory of LLM Agents",
-            "url": "https://arxiv.org/abs/2402.17753",
-            "sourceType": "paper",
-            "publishedAt": "2024-02-27",
-            "claim": "构建超长多会话对话数据集，系统评测智能体对远距离事实的记忆与推理。"
-          },
-          {
-            "title": "MemoryAgentBench",
-            "url": "https://arxiv.org/abs/2507.05257",
-            "sourceType": "paper",
-            "publishedAt": "2025-07-07",
-            "claim": "面向记忆智能体提出准确检索、测试时学习等维度的统一评测框架。"
-          }
-        ],
-        "notes": "评测维度，避开已用过的泛化评测基准词，聚焦记忆专属度量。"
-      },
-      {
-        "word": "Agent 记忆遗忘",
-        "evidence": [
-          {
-            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
-            "url": "https://arxiv.org/abs/2305.10250",
-            "sourceType": "paper",
-            "publishedAt": "2023-05-17",
-            "claim": "借鉴遗忘曲线对记忆强度建模，使低价值记忆随时间自然衰减。"
-          },
           {
             "title": "MemGPT: Towards LLMs as Operating Systems",
             "url": "https://arxiv.org/abs/2310.08560",
             "sourceType": "paper",
             "publishedAt": "2023-10-12",
-            "claim": "通过显式换出与淘汰策略管理记忆层级，避免上下文无限膨胀。"
+            "claim": "将记忆分层管理类比操作系统分页，隐含记忆替换与版本追踪需求。"
           },
           {
-            "title": "Right to be forgotten in LLM agent memory",
-            "url": "https://arxiv.org/abs/2503.15594",
+            "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+            "url": "https://arxiv.org/abs/2501.13956",
             "sourceType": "paper",
-            "publishedAt": "2025-03-19",
-            "claim": "讨论智能体长期记忆中的删除与遗忘机制及其隐私合规要求。"
+            "publishedAt": "2025-01-23",
+            "claim": "用时间知识图谱记录事实有效期与失效时间，天然支持记忆版本与回滚。"
           }
         ],
-        "notes": "遗忘/淘汰策略与合规删除，工程上独立于架构本身。"
+        "notes": "版本化是治理记忆污染的可操作工程手段，有明确系统实现与时间戳语义。"
+      },
+      {
+        "word": "Agent 记忆溯源",
+        "evidence": [
+          {
+            "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+            "url": "https://arxiv.org/abs/2501.13956",
+            "sourceType": "paper",
+            "publishedAt": "2025-01-23",
+            "claim": "每条记忆关联来源对话与时间，支持追溯事实出处。"
+          },
+          {
+            "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+            "url": "https://arxiv.org/abs/2410.10813",
+            "sourceType": "paper",
+            "publishedAt": "2024-10-14",
+            "claim": "评测记忆的可靠性与来源归因，暴露无溯源记忆导致的错误传播。"
+          }
+        ],
+        "notes": "溯源直接对应污染治理：能定位错误记忆来源才能修复，工程可落地。"
+      },
+      {
+        "word": "Agent 记忆去毒",
+        "evidence": [
+          {
+            "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+            "url": "https://arxiv.org/abs/2407.12784",
+            "sourceType": "paper",
+            "publishedAt": "2024-07-17",
+            "claim": "展示通过污染记忆库触发 Agent 错误行为的攻击，并提出检测与缓解思路。"
+          },
+          {
+            "title": "MemoryOS: Memory Operating System for AI Agents",
+            "url": "https://arxiv.org/abs/2506.06326",
+            "sourceType": "paper",
+            "publishedAt": "2025-06-06",
+            "claim": "记忆更新管线中的冲突与噪声处理，可作为去毒机制参考。"
+          }
+        ],
+        "notes": "从安全攻防角度切记忆污染，有明确攻击面与防御手段，区别于泛化污染词。"
       }
     ],
-    "evidenceCount": 15,
-    "evidenceUrlCount": 15
+    "evidenceCount": 10,
+    "evidenceUrlCount": 10
   },
   "gates": {
     "schema": "pass",
@@ -175,7 +140,7 @@
   "apply": {
     "changedFiles": [
       "times/index.html",
-      "content/times/2026-11-w5.md",
+      "content/times/2026-12-w1.md",
       "api/times.json",
       "content/index.json",
       "api/catalog.json"
@@ -186,11 +151,6 @@
       "gate": "pass"
     }
   },
-  "publish": {
-    "commit": "8873d05f4f559724be3724abc272bb076432a7bc",
-    "url": "https://chengguruchun.github.io/times/",
-    "mode": "autonomous",
-    "periodScheme": "YYYY-MM-WN month block, not ISO week"
-  },
+  "publish": {},
   "error": null
 }

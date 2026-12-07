@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T10:16:03Z",
+  "generated": "2026-12-07T09:30:20Z",
   "items": [
     {
       "id": "agent-as-digital-project-manager",
@@ -1536,6 +1536,22 @@
       },
       "name": "物理学 × 生态学：对复杂系统的一个思考",
       "desc": "物理学看规律，生态学看关系与反馈；综合二者，才能理解 LLM 与多 Agent 如何逼近 Complex System Engineering。"
+    },
+    {
+      "id": "times-2026-12-w1",
+      "type": "Times",
+      "title": "2026-12 Week 1 · Agent 记忆溯源",
+      "excerpt": "记忆污染的核心难点在于错误记忆进入后难以定位来源，溯源把治理从被动清洗转为可审计修复。Zep 的时间知识图谱为每条记忆绑定来源对话与时间戳，LongMemEval 则把来源归因纳入评测，二者构成可落地的工程路径。对本站 Agent 系统主线而言，溯源是写入、版本、去毒各环节的共同底座。",
+      "url": "/times/",
+      "date": "2026-12-07",
+      "tags": [
+        "Times",
+        "Hot Words",
+        "Agent 记忆溯源"
+      ],
+      "markdown": "/content/times/2026-12-w1.md",
+      "period": "2026-12-W1",
+      "word": "Agent 记忆溯源"
     },
     {
       "id": "times-2026-11-w5",
