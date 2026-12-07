@@ -1,9 +1,9 @@
 {
   "runId": "hot-words-2026-12-W1-20261207T093013Z",
   "period": "2026-12-W1",
-  "phase": "applied",
+  "phase": "published",
   "startedAt": "2026-12-07T09:30:14Z",
-  "finishedAt": "2026-12-07T09:30:20Z",
+  "finishedAt": "2026-12-07T09:30:23Z",
   "input": {
     "currentWord": "Agent 记忆污染",
     "recentHistory": [
@@ -151,6 +151,11 @@
       "gate": "pass"
     }
   },
-  "publish": {},
+  "publish": {
+    "commit": "f28527ef3494a23b7c6e059a657bc4b2ecf0ee48",
+    "url": "https://chengguruchun.github.io/times/",
+    "mode": "autonomous",
+    "periodScheme": "YYYY-MM-WN month block, not ISO week"
+  },
   "error": null
 }
