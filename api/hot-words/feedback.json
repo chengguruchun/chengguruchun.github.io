@@ -1,8 +1,8 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-07T09:30:23Z",
-  "period": "2026-12-W1",
-  "word": "Agent 记忆溯源",
+  "generated": "2026-12-08T02:45:18Z",
+  "period": "2026-12-W2",
+  "word": "Agent 记忆检索增强",
   "signals": {
     "visits": {
       "site": null,
@@ -24,8 +24,8 @@
     }
   },
   "lastRun": {
-    "runId": "hot-words-2026-12-W1-20261207T093013Z",
-    "phase": "published",
+    "runId": "hot-words-2026-12-W2-20261208T024512Z",
+    "phase": "applied",
     "gates": {
       "schema": "pass",
       "duplicate": "pass",
@@ -35,51 +35,54 @@
       "consistency": "pass"
     },
     "evidenceCount": 10,
-    "publish": {
-      "commit": "f28527ef3494a23b7c6e059a657bc4b2ecf0ee48",
-      "url": "https://chengguruchun.github.io/times/",
-      "mode": "autonomous",
-      "periodScheme": "YYYY-MM-WN month block, not ISO week"
-    },
+    "publish": {},
     "error": null
   },
   "learnHints": {
     "recentWords": [
+      "2026-12-W2: Agent 记忆检索增强",
       "2026-12-W1: Agent 记忆溯源",
       "2026-11-W5: Agent 记忆污染",
       "2026-11-W4: Agent 记忆架构",
       "2026-11-W3: Agent 长程任务",
       "2026-11-W2: Agent 上下文工程",
       "2026-11-W1: Agent 评测基准",
-      "2026-10-W4: Agent 协议标准化",
-      "2026-10-W3: Agent 工具调用可靠性"
+      "2026-10-W4: Agent 协议标准化"
     ],
     "rejectedCandidates": [
       {
-        "word": "Agent 记忆写入策略",
+        "word": "Agent 记忆压缩",
         "reason": "not_chosen",
-        "notes": "聚焦记忆的写入/合并/去重环节，是记忆污染的直接上游控制点，可落到本站 Agent 系统实现。"
+        "notes": "压缩是长程记忆成本与保真的核心权衡，可对接本站上下文工程主线。"
       },
       {
-        "word": "Agent 记忆一致性",
+        "word": "Agent 记忆检索评测",
         "reason": "not_chosen",
-        "notes": "从一致性角度切记忆质量，区别于污染词，强调冲突检测与版本化。"
+        "notes": "把记忆话题落到可量化评测，避免口号化，与已有评测基准词形成具体延伸。"
       },
       {
-        "word": "Agent 记忆版本化",
+        "word": "Agent 记忆检索路由",
         "reason": "not_chosen",
-        "notes": "版本化是治理记忆污染的可操作工程手段，有明确系统实现与时间戳语义。"
+        "notes": "路由决定何时检索、检索哪层记忆，是可实现的系统控制点，区别于写入与去毒。"
       },
       {
-        "word": "Agent 记忆去毒",
+        "word": "Agent 记忆遗忘机制",
         "reason": "not_chosen",
-        "notes": "从安全攻防角度切记忆污染，有明确攻击面与防御手段，区别于泛化污染词。"
+        "notes": "遗忘是被低估的治理手段，通过衰减与淘汰控制记忆噪声，可落到本站 Agent 存储策略。"
       }
     ],
     "prefer": "优先选能落到本站软件 / 系统 / Agent 主线的词，并带至少一条可点开的 https 证据。",
-    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 记忆写入策略、Agent 记忆一致性、Agent 记忆版本化、Agent 记忆去毒。"
+    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 记忆压缩、Agent 记忆检索评测、Agent 记忆检索路由、Agent 记忆遗忘机制。"
   },
   "recentRuns": [
+    {
+      "runId": "hot-words-2026-12-W2-20261208T024512Z",
+      "period": "2026-12-W2",
+      "phase": "applied",
+      "word": "Agent 记忆检索增强",
+      "finishedAt": "2026-12-08T02:45:18Z",
+      "path": "/api/hot-words/runs/hot-words-2026-12-W2-20261208T024512Z.json"
+    },
     {
       "runId": "hot-words-2026-12-W1-20261207T093013Z",
       "period": "2026-12-W1",
@@ -151,14 +154,6 @@
       "word": "Agent 评测基准",
       "finishedAt": "2026-11-02T22:04:54Z",
       "path": "/api/hot-words/runs/hot-words-2026-11-W1-20261102T220454Z.json"
-    },
-    {
-      "runId": "hot-words-2026-11-W1-20261102T072034Z",
-      "period": "2026-11-W1",
-      "phase": "published",
-      "word": "Agent 评测基准",
-      "finishedAt": "2026-11-02T07:20:46Z",
-      "path": "/api/hot-words/runs/hot-words-2026-11-W1-20261102T072034Z.json"
     }
   ],
   "endpoints": {

@@ -1,0 +1,156 @@
+{
+  "runId": "hot-words-2026-12-W2-20261208T024512Z",
+  "period": "2026-12-W2",
+  "phase": "applied",
+  "startedAt": "2026-12-08T02:45:12Z",
+  "finishedAt": "2026-12-08T02:45:18Z",
+  "input": {
+    "currentWord": "Agent 记忆溯源",
+    "recentHistory": [
+      "2026-12-W1: Agent 记忆溯源",
+      "2026-11-W5: Agent 记忆污染",
+      "2026-11-W4: Agent 记忆架构",
+      "2026-11-W3: Agent 长程任务",
+      "2026-11-W2: Agent 上下文工程",
+      "2026-11-W1: Agent 评测基准",
+      "2026-10-W4: Agent 协议标准化",
+      "2026-10-W3: Agent 工具调用可靠性"
+    ],
+    "force": false,
+    "mode": "autonomous",
+    "hasFeedback": true,
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
+  },
+  "proposal": {
+    "word": "Agent 记忆检索增强",
+    "why": "记忆问题的落点在检索而非存储，检索增强决定长程任务能否取到正确历史。Mem0 与相关综述给出可复现的抽取—检索折衷与成本收益，能直接对接本站 Agent 记忆管线与召回评测，避免与已收录的污染、架构词重复。",
+    "candidates": [
+      {
+        "word": "Agent 记忆检索增强",
+        "evidence": [
+          {
+            "title": "Memory in the Age of AI Agents: A Survey",
+            "url": "https://arxiv.org/abs/2512.13564",
+            "sourceType": "paper",
+            "publishedAt": "2025-12",
+            "claim": "系统梳理 Agent 记忆的形成、演化与检索增强机制，指出检索质量是长程任务表现的关键瓶颈。"
+          },
+          {
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "url": "https://arxiv.org/abs/2504.19413",
+            "sourceType": "paper",
+            "publishedAt": "2025-04",
+            "claim": "提出可扩展长期记忆层，通过抽取与检索折衷在真实对话基准上降低 token 成本并提升回答准确率。"
+          }
+        ],
+        "notes": "从检索侧切记忆质量，区别于写入与污染，能直接落到本站 Agent 检索管线与召回评测。"
+      },
+      {
+        "word": "Agent 记忆压缩",
+        "evidence": [
+          {
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "url": "https://arxiv.org/abs/2310.08560",
+            "sourceType": "paper",
+            "publishedAt": "2023-10",
+            "claim": "用分层记忆与上下文换入换出实现超长对话，压缩与摘要策略决定长期记忆可用性。"
+          },
+          {
+            "title": "LangGraph Memory Concepts",
+            "url": "https://langchain-ai.github.io/langgraph/concepts/memory/",
+            "sourceType": "docs",
+            "publishedAt": "2025-06",
+            "claim": "区分短期与长期记忆，给出摘要压缩与语义检索的工程化落地方式。"
+          }
+        ],
+        "notes": "压缩是长程记忆成本与保真的核心权衡，可对接本站上下文工程主线。"
+      },
+      {
+        "word": "Agent 记忆检索评测",
+        "evidence": [
+          {
+            "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+            "url": "https://arxiv.org/abs/2410.10813",
+            "sourceType": "paper",
+            "publishedAt": "2024-10",
+            "claim": "提出长期记忆五维评测，检索与时间推理是当前助手最薄弱环节。"
+          },
+          {
+            "title": "LoCoMo: Evaluating Very Long-Term Conversational Memory of LLM Agents",
+            "url": "https://arxiv.org/abs/2402.17753",
+            "sourceType": "paper",
+            "publishedAt": "2024-02",
+            "claim": "构建超长对话记忆基准，揭示长程检索与一致性推理的显著退化。"
+          }
+        ],
+        "notes": "把记忆话题落到可量化评测，避免口号化，与已有评测基准词形成具体延伸。"
+      },
+      {
+        "word": "Agent 记忆检索路由",
+        "evidence": [
+          {
+            "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+            "url": "https://arxiv.org/abs/2310.11511",
+            "sourceType": "paper",
+            "publishedAt": "2023-10",
+            "claim": "用反思令牌自适应决定是否检索与检索内容，实现检索路由的自控机制。"
+          },
+          {
+            "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented LLMs through Question Complexity",
+            "url": "https://arxiv.org/abs/2403.14403",
+            "sourceType": "paper",
+            "publishedAt": "2024-03",
+            "claim": "按问题复杂度动态选择检索策略，提升多跳与简单查询的整体效率。"
+          }
+        ],
+        "notes": "路由决定何时检索、检索哪层记忆，是可实现的系统控制点，区别于写入与去毒。"
+      },
+      {
+        "word": "Agent 记忆遗忘机制",
+        "evidence": [
+          {
+            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+            "url": "https://arxiv.org/abs/2305.10250",
+            "sourceType": "paper",
+            "publishedAt": "2023-05",
+            "claim": "引入艾宾浩斯式记忆遗忘与强化曲线，实现记忆的动态更新与衰减。"
+          },
+          {
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "url": "https://arxiv.org/abs/2304.03442",
+            "sourceType": "paper",
+            "publishedAt": "2023-04",
+            "claim": "记忆流按重要性、时效与相关性检索，遗忘与反思共同维护长期记忆质量。"
+          }
+        ],
+        "notes": "遗忘是被低估的治理手段，通过衰减与淘汰控制记忆噪声，可落到本站 Agent 存储策略。"
+      }
+    ],
+    "evidenceCount": 10,
+    "evidenceUrlCount": 10
+  },
+  "gates": {
+    "schema": "pass",
+    "duplicate": "pass",
+    "editorial": "pass",
+    "evidence": "pass",
+    "relevance": "pass",
+    "consistency": "pass"
+  },
+  "apply": {
+    "changedFiles": [
+      "times/index.html",
+      "content/times/2026-12-w2.md",
+      "api/times.json",
+      "content/index.json",
+      "api/catalog.json"
+    ],
+    "consistency": {
+      "ok": true,
+      "errors": [],
+      "gate": "pass"
+    }
+  },
+  "publish": {},
+  "error": null
+}

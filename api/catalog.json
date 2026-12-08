@@ -3,7 +3,7 @@
   "skill": "/SKILL.md",
   "product": "/PRODUCT.md",
   "llms": "/llms.txt",
-  "generated": "2026-12-07T09:30:20Z",
+  "generated": "2026-12-08T02:45:18Z",
   "base_url": "https://chengguruchun.github.io",
   "items": [
     {
@@ -1541,6 +1541,22 @@
       },
       "name": "物理学 × 生态学：对复杂系统的一个思考",
       "desc": "物理学看规律，生态学看关系与反馈；综合二者，才能理解 LLM 与多 Agent 如何逼近 Complex System Engineering。"
+    },
+    {
+      "id": "times-2026-12-w2",
+      "type": "Times",
+      "title": "2026-12 Week 2 · Agent 记忆检索增强",
+      "excerpt": "记忆问题的落点在检索而非存储，检索增强决定长程任务能否取到正确历史。Mem0 与相关综述给出可复现的抽取—检索折衷与成本收益，能直接对接本站 Agent 记忆管线与召回评测，避免与已收录的污染、架构词重复。",
+      "url": "/times/",
+      "date": "2026-12-08",
+      "tags": [
+        "Times",
+        "Hot Words",
+        "Agent 记忆检索增强"
+      ],
+      "markdown": "/content/times/2026-12-w2.md",
+      "period": "2026-12-W2",
+      "word": "Agent 记忆检索增强"
     },
     {
       "id": "times-2026-12-w1",

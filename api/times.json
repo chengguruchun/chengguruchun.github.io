@@ -7,9 +7,20 @@
     "meaning": "Nth 7-day block of the calendar month in Asia/Shanghai (days 1–7 = W1, 8–14 = W2, …). Not an ISO 8601 week number.",
     "timezone": "Asia/Shanghai"
   },
-  "current": "2026-12-W1",
-  "updated": "2026-12-07",
+  "current": "2026-12-W2",
+  "updated": "2026-12-08",
   "issues": [
+    {
+      "id": "times-2026-12-w2",
+      "period": "2026-12-W2",
+      "cadence": "weekly",
+      "word": "Agent 记忆检索增强",
+      "title": "2026-12 Week 2 · Agent 记忆检索增强",
+      "why": "记忆问题的落点在检索而非存储，检索增强决定长程任务能否取到正确历史。Mem0 与相关综述给出可复现的抽取—检索折衷与成本收益，能直接对接本站 Agent 记忆管线与召回评测，避免与已收录的污染、架构词重复。",
+      "date": "2026-12-08",
+      "url": "/times/",
+      "markdown": "/content/times/2026-12-w2.md"
+    },
     {
       "id": "times-2026-12-w1",
       "period": "2026-12-W1",
@@ -179,5 +190,5 @@
       "slug": "2026-09-w1"
     }
   ],
-  "currentProposalHash": "b03a934bed28e57d"
+  "currentProposalHash": "7478c69018a03de3"
 }
