@@ -1,6 +1,6 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-08T02:45:18Z",
+  "generated": "2026-12-08T02:45:21Z",
   "period": "2026-12-W2",
   "word": "Agent 记忆检索增强",
   "signals": {
@@ -25,7 +25,7 @@
   },
   "lastRun": {
     "runId": "hot-words-2026-12-W2-20261208T024512Z",
-    "phase": "applied",
+    "phase": "published",
     "gates": {
       "schema": "pass",
       "duplicate": "pass",
@@ -35,7 +35,12 @@
       "consistency": "pass"
     },
     "evidenceCount": 10,
-    "publish": {},
+    "publish": {
+      "commit": "c6896851f17cace71c55b589e1f9a05fba42b5ed",
+      "url": "https://chengguruchun.github.io/times/",
+      "mode": "autonomous",
+      "periodScheme": "YYYY-MM-WN month block, not ISO week"
+    },
     "error": null
   },
   "learnHints": {
@@ -78,9 +83,9 @@
     {
       "runId": "hot-words-2026-12-W2-20261208T024512Z",
       "period": "2026-12-W2",
-      "phase": "applied",
+      "phase": "published",
       "word": "Agent 记忆检索增强",
-      "finishedAt": "2026-12-08T02:45:18Z",
+      "finishedAt": "2026-12-08T02:45:21Z",
       "path": "/api/hot-words/runs/hot-words-2026-12-W2-20261208T024512Z.json"
     },
     {

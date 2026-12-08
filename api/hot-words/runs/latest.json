@@ -1,9 +1,9 @@
 {
   "runId": "hot-words-2026-12-W2-20261208T024512Z",
   "period": "2026-12-W2",
-  "phase": "applied",
+  "phase": "published",
   "startedAt": "2026-12-08T02:45:12Z",
-  "finishedAt": "2026-12-08T02:45:18Z",
+  "finishedAt": "2026-12-08T02:45:21Z",
   "input": {
     "currentWord": "Agent 记忆溯源",
     "recentHistory": [
@@ -151,6 +151,11 @@
       "gate": "pass"
     }
   },
-  "publish": {},
+  "publish": {
+    "commit": "c6896851f17cace71c55b589e1f9a05fba42b5ed",
+    "url": "https://chengguruchun.github.io/times/",
+    "mode": "autonomous",
+    "periodScheme": "YYYY-MM-WN month block, not ISO week"
+  },
   "error": null
 }
