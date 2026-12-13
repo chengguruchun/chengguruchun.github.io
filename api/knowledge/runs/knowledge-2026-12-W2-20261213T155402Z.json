@@ -1,0 +1,87 @@
+{
+  "runId": "knowledge-2026-12-W2-20261213T155402Z",
+  "period": "2026-12-W2",
+  "phase": "needs_review",
+  "verdict": "needs_review",
+  "startedAt": "2026-12-13T15:54:02Z",
+  "finishedAt": "2026-12-13T15:54:02Z",
+  "input": {
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week",
+    "as_of": "2026-12-13"
+  },
+  "gates": {
+    "surfaces": "pass",
+    "coverage": "pass",
+    "times_excluded": "pass",
+    "cadence": "pass",
+    "due": "info"
+  },
+  "checks": [
+    {
+      "gate": "surfaces",
+      "ok": true,
+      "hard": true,
+      "detail": "criteria + knowledge.json present"
+    },
+    {
+      "gate": "coverage",
+      "ok": true,
+      "hard": true,
+      "detail": "all catalog Articles/Diverse are in the registry"
+    },
+    {
+      "gate": "times_excluded",
+      "ok": true,
+      "hard": true,
+      "detail": "Times/Hot Words excluded from lifecycle"
+    },
+    {
+      "gate": "cadence",
+      "ok": true,
+      "hard": true,
+      "detail": "every item has next_review"
+    },
+    {
+      "gate": "due",
+      "ok": false,
+      "hard": false,
+      "detail": "8 item(s) need review"
+    }
+  ],
+  "due": [
+    "reasoning-scale-knowledge-external",
+    "agent-industrial-internet",
+    "agent-evaluation-proxy-vs-real-outcome",
+    "agent-optimizer-experience-policy",
+    "agent-skill-evolution-pruning",
+    "saas-ecommerce-agent-thinking",
+    "iot-agent-reconstruction",
+    "k8s-to-agent-control-plane"
+  ],
+  "stale": [
+    "reasoning-scale-knowledge-external",
+    "agent-industrial-internet",
+    "agent-evaluation-proxy-vs-real-outcome",
+    "agent-optimizer-experience-policy",
+    "agent-skill-evolution-pruning",
+    "saas-ecommerce-agent-thinking",
+    "iot-agent-reconstruction",
+    "k8s-to-agent-control-plane"
+  ],
+  "changed": [],
+  "contested": [],
+  "summary": {
+    "items": 45,
+    "due": 8,
+    "stale": 8,
+    "changed": 0,
+    "contested": 0,
+    "fail": 0
+  },
+  "criteria": "/api/knowledge-criteria.json",
+  "registry": "/api/knowledge.json",
+  "publish": {
+    "url": "https://chengguruchun.github.io/api/knowledge/runs/latest.json"
+  },
+  "error": null
+}
