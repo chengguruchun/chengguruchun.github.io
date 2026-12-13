@@ -3,7 +3,7 @@
   "skill": "/SKILL.md",
   "product": "/PRODUCT.md",
   "llms": "/llms.txt",
-  "generated": "2026-12-08T02:45:18Z",
+  "generated": "2026-12-13T15:24:57Z",
   "base_url": "https://chengguruchun.github.io",
   "items": [
     {
@@ -1110,11 +1110,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/reasoning-scale-knowledge-external.md",
       "content": "/content/articles/reasoning-scale-knowledge-external.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1144,11 +1144,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-industrial-internet.md",
       "content": "/content/articles/agent-industrial-internet.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1216,11 +1216,11 @@
       "contribution": "original_candidate",
       "thought_id": "thought-proxy-vs-outcome",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1250,11 +1250,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-optimizer-experience-policy.md",
       "content": "/content/articles/agent-optimizer-experience-policy.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1284,11 +1284,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-skill-evolution-pruning.md",
       "content": "/content/articles/agent-skill-evolution-pruning.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1386,11 +1386,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/saas-ecommerce-agent-thinking.md",
       "content": "/content/articles/saas-ecommerce-agent-thinking.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-07",
         "next_review": "2026-12-06",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1419,11 +1419,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/iot-agent-reconstruction.md",
       "content": "/content/articles/iot-agent-reconstruction.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-07",
         "next_review": "2026-12-06",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,

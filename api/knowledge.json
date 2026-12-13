@@ -1,7 +1,7 @@
 {
   "name": "AI Knowledge Lab · Knowledge registry",
-  "generated": "2026-12-06T10:16:03Z",
-  "as_of": "2026-12-06",
+  "generated": "2026-12-13T15:24:57Z",
+  "as_of": "2026-12-13",
   "criteria": "/api/knowledge-criteria.json",
   "criteria_version": "2026-09-16.2",
   "loop": "/KNOWLEDGE_LOOP.md",
@@ -9,13 +9,20 @@
     "Times"
   ],
   "counts": {
-    "fresh": 44,
-    "stale": 1,
+    "fresh": 37,
+    "stale": 8,
     "changed": 0,
     "contested": 0,
     "archived": 0
   },
   "due": [
+    "reasoning-scale-knowledge-external",
+    "agent-industrial-internet",
+    "agent-evaluation-proxy-vs-real-outcome",
+    "agent-optimizer-experience-policy",
+    "agent-skill-evolution-pruning",
+    "saas-ecommerce-agent-thinking",
+    "iot-agent-reconstruction",
     "k8s-to-agent-control-plane"
   ],
   "items": [
@@ -992,11 +999,11 @@
       "published_date": "2026-09-08",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/reasoning-scale-knowledge-external.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1022,11 +1029,11 @@
       "published_date": "2026-09-08",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-industrial-internet.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1082,11 +1089,11 @@
       "published_date": "2026-09-08",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-evaluation-proxy-vs-real-outcome.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1112,11 +1119,11 @@
       "published_date": "2026-09-08",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-optimizer-experience-policy.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1142,11 +1149,11 @@
       "published_date": "2026-09-08",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-skill-evolution-pruning.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-08",
         "next_review": "2026-12-07",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1232,11 +1239,11 @@
       "published_date": "2026-09-07",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/saas-ecommerce-agent-thinking.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-07",
         "next_review": "2026-12-06",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1261,11 +1268,11 @@
       "published_date": "2026-09-07",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/iot-agent-reconstruction.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-07",
         "next_review": "2026-12-06",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,

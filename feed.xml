@@ -5,8 +5,24 @@
     <link>https://chengguruchun.github.io/</link>
     <description>chengguruchun · Blog for Agents · 知识博客（文章 / Diverse Lab 等有日期条目）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://chengguruchun.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12 Week 2 · Agent 记忆检索增强</title>
+      <link>https://chengguruchun.github.io/times/</link>
+      <guid isPermaLink="true">https://chengguruchun.github.io/times/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Times</category>
+      <description>记忆问题的落点在检索而非存储，检索增强决定长程任务能否取到正确历史。Mem0 与相关综述给出可复现的抽取—检索折衷与成本收益，能直接对接本站 Agent 记忆管线与召回评测，避免与已收录的污染、架构词重复。</description>
+    </item>
+    <item>
+      <title>2026-12 Week 1 · Agent 记忆溯源</title>
+      <link>https://chengguruchun.github.io/times/</link>
+      <guid isPermaLink="true">https://chengguruchun.github.io/times/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Times</category>
+      <description>记忆污染的核心难点在于错误记忆进入后难以定位来源，溯源把治理从被动清洗转为可审计修复。Zep 的时间知识图谱为每条记忆绑定来源对话与时间戳，LongMemEval 则把来源归因纳入评测，二者构成可落地的工程路径。对本站 Agent 系统主线而言，溯源是写入、版本、去毒各环节的共同底座。</description>
+    </item>
     <item>
       <title>2026-11 Week 5 · Agent 记忆污染</title>
       <link>https://chengguruchun.github.io/times/</link>
