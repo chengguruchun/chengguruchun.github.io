@@ -1,7 +1,15 @@
 {
   "name": "Agent-native run index",
-  "generated": "2026-12-06T09:43:52Z",
+  "generated": "2026-12-13T15:20:14Z",
   "items": [
+    {
+      "runId": "agent-native-2026-12-W2-20261213T152010Z",
+      "period": "2026-12-W2",
+      "phase": "checked",
+      "verdict": "agent-native",
+      "finishedAt": "2026-12-13T15:20:14Z",
+      "path": "/api/agent-native/runs/agent-native-2026-12-W2-20261213T152010Z.json"
+    },
     {
       "runId": "agent-native-2026-12-W1-20261206T094351Z",
       "period": "2026-12-W1",
