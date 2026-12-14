@@ -1,6 +1,6 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-08T02:45:21Z",
+  "generated": "2026-12-14T15:18:36Z",
   "period": "2026-12-W2",
   "word": "Agent 记忆检索增强",
   "signals": {
@@ -24,24 +24,19 @@
     }
   },
   "lastRun": {
-    "runId": "hot-words-2026-12-W2-20261208T024512Z",
-    "phase": "published",
+    "runId": "hot-words-2026-12-W2-20261214T151836Z",
+    "phase": "skipped",
     "gates": {
-      "schema": "pass",
+      "schema": "skip",
       "duplicate": "pass",
-      "editorial": "pass",
-      "evidence": "pass",
-      "relevance": "pass",
-      "consistency": "pass"
+      "editorial": "skip",
+      "evidence": "skip",
+      "relevance": "skip",
+      "consistency": "skip"
     },
-    "evidenceCount": 10,
-    "publish": {
-      "commit": "c6896851f17cace71c55b589e1f9a05fba42b5ed",
-      "url": "https://chengguruchun.github.io/times/",
-      "mode": "autonomous",
-      "periodScheme": "YYYY-MM-WN month block, not ISO week"
-    },
-    "error": null
+    "evidenceCount": 0,
+    "publish": {},
+    "error": "Period 2026-12-W2 already published (Agent 记忆检索增强); skip apply/push (pass force=true to override)"
   },
   "learnHints": {
     "recentWords": [
@@ -54,32 +49,19 @@
       "2026-11-W1: Agent 评测基准",
       "2026-10-W4: Agent 协议标准化"
     ],
-    "rejectedCandidates": [
-      {
-        "word": "Agent 记忆压缩",
-        "reason": "not_chosen",
-        "notes": "压缩是长程记忆成本与保真的核心权衡，可对接本站上下文工程主线。"
-      },
-      {
-        "word": "Agent 记忆检索评测",
-        "reason": "not_chosen",
-        "notes": "把记忆话题落到可量化评测，避免口号化，与已有评测基准词形成具体延伸。"
-      },
-      {
-        "word": "Agent 记忆检索路由",
-        "reason": "not_chosen",
-        "notes": "路由决定何时检索、检索哪层记忆，是可实现的系统控制点，区别于写入与去毒。"
-      },
-      {
-        "word": "Agent 记忆遗忘机制",
-        "reason": "not_chosen",
-        "notes": "遗忘是被低估的治理手段，通过衰减与淘汰控制记忆噪声，可落到本站 Agent 存储策略。"
-      }
-    ],
-    "prefer": "优先选能落到本站软件 / 系统 / Agent 主线的词，并带至少一条可点开的 https 证据。",
-    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 记忆压缩、Agent 记忆检索评测、Agent 记忆检索路由、Agent 记忆遗忘机制。"
+    "rejectedCandidates": [],
+    "prefer": "下一轮务必补齐结构化证据（title/url/claim）；先有来源，再谈热度。",
+    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。"
   },
   "recentRuns": [
+    {
+      "runId": "hot-words-2026-12-W2-20261214T151836Z",
+      "period": "2026-12-W2",
+      "phase": "skipped",
+      "word": "Agent 记忆检索增强",
+      "finishedAt": "2026-12-14T15:18:36Z",
+      "path": "/api/hot-words/runs/hot-words-2026-12-W2-20261214T151836Z.json"
+    },
     {
       "runId": "hot-words-2026-12-W2-20261208T024512Z",
       "period": "2026-12-W2",
@@ -151,14 +133,6 @@
       "word": "Agent 上下文工程",
       "finishedAt": "2026-11-09T07:42:01Z",
       "path": "/api/hot-words/runs/hot-words-2026-11-W2-20261109T074150Z.json"
-    },
-    {
-      "runId": "hot-words-2026-11-W1-20261102T220454Z",
-      "period": "2026-11-W1",
-      "phase": "skipped",
-      "word": "Agent 评测基准",
-      "finishedAt": "2026-11-02T22:04:54Z",
-      "path": "/api/hot-words/runs/hot-words-2026-11-W1-20261102T220454Z.json"
     }
   ],
   "endpoints": {
