@@ -1,8 +1,8 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-14T15:18:36Z",
-  "period": "2026-12-W2",
-  "word": "Agent 记忆检索增强",
+  "generated": "2026-12-15T10:30:52Z",
+  "period": "2026-12-W3",
+  "word": "Agent 记忆写入策略",
   "signals": {
     "visits": {
       "site": null,
@@ -24,36 +24,65 @@
     }
   },
   "lastRun": {
-    "runId": "hot-words-2026-12-W2-20261214T151836Z",
-    "phase": "skipped",
+    "runId": "hot-words-2026-12-W3-20261215T103045Z",
+    "phase": "applied",
     "gates": {
-      "schema": "skip",
+      "schema": "pass",
       "duplicate": "pass",
-      "editorial": "skip",
-      "evidence": "skip",
-      "relevance": "skip",
-      "consistency": "skip"
+      "editorial": "pass",
+      "evidence": "pass",
+      "relevance": "pass",
+      "consistency": "pass"
     },
-    "evidenceCount": 0,
+    "evidenceCount": 15,
     "publish": {},
-    "error": "Period 2026-12-W2 already published (Agent 记忆检索增强); skip apply/push (pass force=true to override)"
+    "error": null
   },
   "learnHints": {
     "recentWords": [
+      "2026-12-W3: Agent 记忆写入策略",
       "2026-12-W2: Agent 记忆检索增强",
       "2026-12-W1: Agent 记忆溯源",
       "2026-11-W5: Agent 记忆污染",
       "2026-11-W4: Agent 记忆架构",
       "2026-11-W3: Agent 长程任务",
       "2026-11-W2: Agent 上下文工程",
-      "2026-11-W1: Agent 评测基准",
-      "2026-10-W4: Agent 协议标准化"
+      "2026-11-W1: Agent 评测基准"
     ],
-    "rejectedCandidates": [],
-    "prefer": "下一轮务必补齐结构化证据（title/url/claim）；先有来源，再谈热度。",
-    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。"
+    "rejectedCandidates": [
+      {
+        "word": "Agent 记忆压缩",
+        "reason": "not_chosen",
+        "notes": "与已禁的检索增强、溯源、污染不重合，聚焦'写少写对'的压缩与淘汰策略，工程落地性强。"
+      },
+      {
+        "word": "Agent 记忆评估",
+        "reason": "not_chosen",
+        "notes": "补齐'效果如何度量'的缺口，可与 11-W1 的 Agent 评测基准形成方法论延伸，但落点在记忆专项。"
+      },
+      {
+        "word": "Agent 记忆冲突消解",
+        "reason": "not_chosen",
+        "notes": "与已禁的'记忆污染'相邻但不同：污染讲来源可信度，冲突消解讲时序与一致性维护，需在证据上明确区分。"
+      },
+      {
+        "word": "Agent 记忆可观测性",
+        "reason": "not_chosen",
+        "notes": "面向线上排障，回答'记忆为什么没被用上'，与评测类词条互补，来源以标准与工具文档为主。"
+      }
+    ],
+    "prefer": "优先选能落到本站软件 / 系统 / Agent 主线的词，并带至少一条可点开的 https 证据。",
+    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 记忆压缩、Agent 记忆评估、Agent 记忆冲突消解、Agent 记忆可观测性。"
   },
   "recentRuns": [
+    {
+      "runId": "hot-words-2026-12-W3-20261215T103045Z",
+      "period": "2026-12-W3",
+      "phase": "applied",
+      "word": "Agent 记忆写入策略",
+      "finishedAt": "2026-12-15T10:30:52Z",
+      "path": "/api/hot-words/runs/hot-words-2026-12-W3-20261215T103045Z.json"
+    },
     {
       "runId": "hot-words-2026-12-W2-20261214T151836Z",
       "period": "2026-12-W2",
@@ -125,14 +154,6 @@
       "word": "Agent 上下文工程",
       "finishedAt": "2026-11-09T22:50:43Z",
       "path": "/api/hot-words/runs/hot-words-2026-11-W2-20261109T225043Z.json"
-    },
-    {
-      "runId": "hot-words-2026-11-W2-20261109T074150Z",
-      "period": "2026-11-W2",
-      "phase": "published",
-      "word": "Agent 上下文工程",
-      "finishedAt": "2026-11-09T07:42:01Z",
-      "path": "/api/hot-words/runs/hot-words-2026-11-W2-20261109T074150Z.json"
     }
   ],
   "endpoints": {

@@ -7,9 +7,20 @@
     "meaning": "Nth 7-day block of the calendar month in Asia/Shanghai (days 1–7 = W1, 8–14 = W2, …). Not an ISO 8601 week number.",
     "timezone": "Asia/Shanghai"
   },
-  "current": "2026-12-W2",
-  "updated": "2026-12-08",
+  "current": "2026-12-W3",
+  "updated": "2026-12-15",
   "issues": [
+    {
+      "id": "times-2026-12-w3",
+      "period": "2026-12-W3",
+      "cadence": "weekly",
+      "word": "Agent 记忆写入策略",
+      "title": "2026-12 Week 3 · Agent 记忆写入策略",
+      "why": "连续三周的记忆话题都停在'怎么查、从哪来、别被污染'，缺的是写入侧的工程决策：何时写、写什么粒度、冲突如何合并。Mem0 与 LangMem 已把抽取-更新-消解流水线做成可复用原语，Generative Agents 的重要性打分与反思触发也提供了可引用的设计依据。把这一词作为本周热词，能把讨论从检索效果拉回到数据入口质量，与已禁词条形成明确区分而非重复。",
+      "date": "2026-12-15",
+      "url": "/times/",
+      "markdown": "/content/times/2026-12-w3.md"
+    },
     {
       "id": "times-2026-12-w2",
       "period": "2026-12-W2",
@@ -190,5 +201,5 @@
       "slug": "2026-09-w1"
     }
   ],
-  "currentProposalHash": "7478c69018a03de3"
+  "currentProposalHash": "2ddfec4e50c49f9b"
 }

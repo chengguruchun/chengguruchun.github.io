@@ -1,9 +1,9 @@
 {
-  "runId": "hot-words-2026-12-W2-20261214T151836Z",
-  "period": "2026-12-W2",
-  "phase": "skipped",
-  "startedAt": "2026-12-14T15:18:36Z",
-  "finishedAt": "2026-12-14T15:18:36Z",
+  "runId": "hot-words-2026-12-W3-20261215T103045Z",
+  "period": "2026-12-W3",
+  "phase": "applied",
+  "startedAt": "2026-12-15T10:30:45Z",
+  "finishedAt": "2026-12-15T10:30:52Z",
   "input": {
     "currentWord": "Agent 记忆检索增强",
     "recentHistory": [
@@ -22,20 +22,170 @@
     "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
   },
   "proposal": {
-    "word": "Agent 记忆检索增强",
-    "candidates": [],
-    "evidenceCount": 0,
-    "why": ""
+    "word": "Agent 记忆写入策略",
+    "why": "连续三周的记忆话题都停在'怎么查、从哪来、别被污染'，缺的是写入侧的工程决策：何时写、写什么粒度、冲突如何合并。Mem0 与 LangMem 已把抽取-更新-消解流水线做成可复用原语，Generative Agents 的重要性打分与反思触发也提供了可引用的设计依据。把这一词作为本周热词，能把讨论从检索效果拉回到数据入口质量，与已禁词条形成明确区分而非重复。",
+    "candidates": [
+      {
+        "word": "Agent 记忆压缩",
+        "evidence": [
+          {
+            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+            "url": "https://arxiv.org/abs/2305.10250",
+            "sourceType": "paper",
+            "publishedAt": "2023-05-17",
+            "claim": "提出记忆遗忘曲线式更新与摘要压缩，用较少的记忆条目保留长期交互信息。"
+          },
+          {
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "url": "https://arxiv.org/abs/2310.08560",
+            "sourceType": "paper",
+            "publishedAt": "2023-10-12",
+            "claim": "通过分层记忆与分页换入换出，把上下文窗口当作受限资源管理，隐含了记忆压缩与淘汰机制。"
+          },
+          {
+            "title": "LangGraph Memory 概念文档",
+            "url": "https://langchain-ai.github.io/langgraph/concepts/memory/",
+            "sourceType": "docs",
+            "publishedAt": "2024-11-01",
+            "claim": "区分短期与长期记忆，并给出摘要、写入与检索的组合模式，是工程侧记忆压缩的直接依据。"
+          }
+        ],
+        "notes": "与已禁的检索增强、溯源、污染不重合，聚焦'写少写对'的压缩与淘汰策略，工程落地性强。"
+      },
+      {
+        "word": "Agent 记忆写入策略",
+        "evidence": [
+          {
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "url": "https://arxiv.org/abs/2304.03442",
+            "sourceType": "paper",
+            "publishedAt": "2023-04-07",
+            "claim": "提出记忆流与重要性打分、反思触发机制，决定哪些交互被写入并保留。"
+          },
+          {
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "url": "https://arxiv.org/abs/2504.19413",
+            "sourceType": "paper",
+            "publishedAt": "2025-04-28",
+            "claim": "给出抽取、更新、冲突消解的写入流水线，并报告相对基线的准确率与成本改进。"
+          },
+          {
+            "title": "LangMem SDK 文档",
+            "url": "https://langchain-ai.github.io/langmem/",
+            "sourceType": "docs",
+            "publishedAt": "2025-02-01",
+            "claim": "提供记忆提取与热路径/后台写入的原语，说明写入时机与结构化 schema 的工程取舍。"
+          }
+        ],
+        "notes": "把讨论从'怎么查'转向'什么时候写、写什么、冲突怎么办'，与近期词条形成递进而非重复。"
+      },
+      {
+        "word": "Agent 记忆评估",
+        "evidence": [
+          {
+            "title": "LoCoMo: Evaluating Very Long-Term Conversational Memory of LLM Agents",
+            "url": "https://arxiv.org/abs/2402.17753",
+            "sourceType": "paper",
+            "publishedAt": "2024-02-27",
+            "claim": "构建超长多轮对话基准，系统评测记忆检索、时序推理与幻觉。"
+          },
+          {
+            "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+            "url": "https://arxiv.org/abs/2410.10813",
+            "sourceType": "paper",
+            "publishedAt": "2024-10-14",
+            "claim": "提出五类长期记忆能力维度与统一评测协议，暴露现有系统在信息更新与时间推理上的短板。"
+          },
+          {
+            "title": "MemBench 项目页",
+            "url": "https://github.com/import-myself/Membench",
+            "sourceType": "repo",
+            "publishedAt": "2025-03-01",
+            "claim": "开源记忆评测框架，覆盖参与度与准确性等多维指标，便于复现对比。"
+          }
+        ],
+        "notes": "补齐'效果如何度量'的缺口，可与 11-W1 的 Agent 评测基准形成方法论延伸，但落点在记忆专项。"
+      },
+      {
+        "word": "Agent 记忆冲突消解",
+        "evidence": [
+          {
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "url": "https://arxiv.org/abs/2504.19413",
+            "sourceType": "paper",
+            "publishedAt": "2025-04-28",
+            "claim": "在写入阶段对新增事实与既有记忆做 ADD/UPDATE/DELETE 判定，处理相互矛盾的陈述。"
+          },
+          {
+            "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+            "url": "https://arxiv.org/abs/2501.13956",
+            "sourceType": "paper",
+            "publishedAt": "2025-01-23",
+            "claim": "用带时间有效区间的知识图谱表示事实，使过时信息失效而非简单覆盖。"
+          },
+          {
+            "title": "MemoryOS of AI Agent",
+            "url": "https://arxiv.org/abs/2506.06326",
+            "sourceType": "paper",
+            "publishedAt": "2025-06-06",
+            "claim": "提出分层记忆存储与热更新机制，讨论新旧信息替换与短期长期记忆协同。"
+          }
+        ],
+        "notes": "与已禁的'记忆污染'相邻但不同：污染讲来源可信度，冲突消解讲时序与一致性维护，需在证据上明确区分。"
+      },
+      {
+        "word": "Agent 记忆可观测性",
+        "evidence": [
+          {
+            "title": "OpenTelemetry GenAI 语义约定",
+            "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+            "sourceType": "docs",
+            "publishedAt": "2025-04-01",
+            "claim": "为 LLM 与 Agent 调用定义统一 span 与属性，可承载记忆读写事件的追踪。"
+          },
+          {
+            "title": "LangSmith 可观测性文档",
+            "url": "https://docs.smith.langchain.com/observability",
+            "sourceType": "docs",
+            "publishedAt": "2025-01-15",
+            "claim": "支持对检索与记忆相关调用做链路追踪与数据集回放，定位记忆命中与失效。"
+          },
+          {
+            "title": "Arize Phoenix 开源项目",
+            "url": "https://github.com/Arize-ai/phoenix",
+            "sourceType": "repo",
+            "publishedAt": "2025-02-10",
+            "claim": "开源 LLM 追踪与评估工具，可对 RAG 与记忆检索链路做可视化诊断。"
+          }
+        ],
+        "notes": "面向线上排障，回答'记忆为什么没被用上'，与评测类词条互补，来源以标准与工具文档为主。"
+      }
+    ],
+    "evidenceCount": 15,
+    "evidenceUrlCount": 15
   },
   "gates": {
-    "schema": "skip",
+    "schema": "pass",
     "duplicate": "pass",
-    "editorial": "skip",
-    "evidence": "skip",
-    "relevance": "skip",
-    "consistency": "skip"
+    "editorial": "pass",
+    "evidence": "pass",
+    "relevance": "pass",
+    "consistency": "pass"
   },
-  "apply": {},
+  "apply": {
+    "changedFiles": [
+      "times/index.html",
+      "content/times/2026-12-w3.md",
+      "api/times.json",
+      "content/index.json",
+      "api/catalog.json"
+    ],
+    "consistency": {
+      "ok": true,
+      "errors": [],
+      "gate": "pass"
+    }
+  },
   "publish": {},
-  "error": "Period 2026-12-W2 already published (Agent 记忆检索增强); skip apply/push (pass force=true to override)"
+  "error": null
 }

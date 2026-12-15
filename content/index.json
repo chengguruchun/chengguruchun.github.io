@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T15:54:03Z",
+  "generated": "2026-12-15T10:30:52Z",
   "items": [
     {
       "id": "agent-as-digital-project-manager",
@@ -1536,6 +1536,22 @@
       },
       "name": "物理学 × 生态学：对复杂系统的一个思考",
       "desc": "物理学看规律，生态学看关系与反馈；综合二者，才能理解 LLM 与多 Agent 如何逼近 Complex System Engineering。"
+    },
+    {
+      "id": "times-2026-12-w3",
+      "type": "Times",
+      "title": "2026-12 Week 3 · Agent 记忆写入策略",
+      "excerpt": "连续三周的记忆话题都停在'怎么查、从哪来、别被污染'，缺的是写入侧的工程决策：何时写、写什么粒度、冲突如何合并。Mem0 与 LangMem 已把抽取-更新-消解流水线做成可复用原语，Generative Agents 的重要性打分与反思触发也提供了可引用的设计依据。把这一词作为本周热词，能把讨论从检索效果拉回到数据入口质量，与已禁词条形成明确区分而非重复。",
+      "url": "/times/",
+      "date": "2026-12-15",
+      "tags": [
+        "Times",
+        "Hot Words",
+        "Agent 记忆写入策略"
+      ],
+      "markdown": "/content/times/2026-12-w3.md",
+      "period": "2026-12-W3",
+      "word": "Agent 记忆写入策略"
     },
     {
       "id": "times-2026-12-w2",
