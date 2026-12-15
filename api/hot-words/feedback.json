@@ -1,6 +1,6 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-15T10:30:52Z",
+  "generated": "2026-12-15T10:30:54Z",
   "period": "2026-12-W3",
   "word": "Agent 记忆写入策略",
   "signals": {
@@ -25,7 +25,7 @@
   },
   "lastRun": {
     "runId": "hot-words-2026-12-W3-20261215T103045Z",
-    "phase": "applied",
+    "phase": "published",
     "gates": {
       "schema": "pass",
       "duplicate": "pass",
@@ -35,7 +35,12 @@
       "consistency": "pass"
     },
     "evidenceCount": 15,
-    "publish": {},
+    "publish": {
+      "commit": "5667fdb5708ddf64f888aaa03d3800662c31e9ba",
+      "url": "https://chengguruchun.github.io/times/",
+      "mode": "autonomous",
+      "periodScheme": "YYYY-MM-WN month block, not ISO week"
+    },
     "error": null
   },
   "learnHints": {
@@ -78,9 +83,9 @@
     {
       "runId": "hot-words-2026-12-W3-20261215T103045Z",
       "period": "2026-12-W3",
-      "phase": "applied",
+      "phase": "published",
       "word": "Agent 记忆写入策略",
-      "finishedAt": "2026-12-15T10:30:52Z",
+      "finishedAt": "2026-12-15T10:30:54Z",
       "path": "/api/hot-words/runs/hot-words-2026-12-W3-20261215T103045Z.json"
     },
     {
