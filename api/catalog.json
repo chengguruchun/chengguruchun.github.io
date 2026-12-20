@@ -3,7 +3,7 @@
   "skill": "/SKILL.md",
   "product": "/PRODUCT.md",
   "llms": "/llms.txt",
-  "generated": "2026-12-15T10:30:52Z",
+  "generated": "2026-12-20T07:30:22Z",
   "base_url": "https://chengguruchun.github.io",
   "items": [
     {
@@ -778,11 +778,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/from-mes-to-manufacturing-agent-runtime.md",
       "content": "/content/articles/from-mes-to-manufacturing-agent-runtime.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-16",
         "next_review": "2026-12-15",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -845,11 +845,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/fde-agent-opportunity-discovery.md",
       "content": "/content/articles/fde-agent-opportunity-discovery.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-17",
         "next_review": "2026-12-16",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -877,11 +877,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/agent-runtime-cognitive-actor.md",
       "content": "/content/articles/agent-runtime-cognitive-actor.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-20",
         "next_review": "2026-12-19",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -975,11 +975,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/ai-era-production-consumption-balance.md",
       "content": "/content/articles/ai-era-production-consumption-balance.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-16",
         "next_review": "2026-12-15",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1008,11 +1008,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/iot-agent-from-automation-to-physical-infrastructure-part-ii.md",
       "content": "/content/articles/iot-agent-from-automation-to-physical-infrastructure-part-ii.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-16",
         "next_review": "2026-12-15",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1043,11 +1043,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/iot-agent-from-automation-to-physical-infrastructure.md",
       "content": "/content/articles/iot-agent-from-automation-to-physical-infrastructure.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-17",
         "next_review": "2026-12-16",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -1076,11 +1076,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/domain-driven-agent-tool-design.md",
       "content": "/content/articles/domain-driven-agent-tool-design.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-19",
         "next_review": "2026-12-18",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,

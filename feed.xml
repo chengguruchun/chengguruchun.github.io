@@ -5,8 +5,16 @@
     <link>https://chengguruchun.github.io/</link>
     <description>chengguruchun · Blog for Agents · 知识博客（文章 / Diverse Lab 等有日期条目）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://chengguruchun.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12 Week 3 · Agent 记忆写入策略</title>
+      <link>https://chengguruchun.github.io/times/</link>
+      <guid isPermaLink="true">https://chengguruchun.github.io/times/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Times</category>
+      <description>连续三周的记忆话题都停在'怎么查、从哪来、别被污染'，缺的是写入侧的工程决策：何时写、写什么粒度、冲突如何合并。Mem0 与 LangMem 已把抽取-更新-消解流水线做成可复用原语，Generative Agents 的重要性打分与反思触发也提供了可引用的设计依据。把这一词作为本周热词，能把讨论从检索效果拉回到数据入口质量，与已禁词条形成明确区分而非重复。</description>
+    </item>
     <item>
       <title>2026-12 Week 2 · Agent 记忆检索增强</title>
       <link>https://chengguruchun.github.io/times/</link>
