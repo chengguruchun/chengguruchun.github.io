@@ -1,0 +1,101 @@
+{
+  "runId": "knowledge-2026-12-W3-20261220T075903Z",
+  "period": "2026-12-W3",
+  "phase": "needs_review",
+  "verdict": "needs_review",
+  "startedAt": "2026-12-20T07:59:05Z",
+  "finishedAt": "2026-12-20T07:59:05Z",
+  "input": {
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week",
+    "as_of": "2026-12-20"
+  },
+  "gates": {
+    "surfaces": "pass",
+    "coverage": "pass",
+    "times_excluded": "pass",
+    "cadence": "pass",
+    "due": "info"
+  },
+  "checks": [
+    {
+      "gate": "surfaces",
+      "ok": true,
+      "hard": true,
+      "detail": "criteria + knowledge.json present"
+    },
+    {
+      "gate": "coverage",
+      "ok": true,
+      "hard": true,
+      "detail": "all catalog Articles/Diverse are in the registry"
+    },
+    {
+      "gate": "times_excluded",
+      "ok": true,
+      "hard": true,
+      "detail": "Times/Hot Words excluded from lifecycle"
+    },
+    {
+      "gate": "cadence",
+      "ok": true,
+      "hard": true,
+      "detail": "every item has next_review"
+    },
+    {
+      "gate": "due",
+      "ok": false,
+      "hard": false,
+      "detail": "15 item(s) need review"
+    }
+  ],
+  "due": [
+    "from-mes-to-manufacturing-agent-runtime",
+    "fde-agent-opportunity-discovery",
+    "agent-runtime-cognitive-actor",
+    "ai-era-production-consumption-balance",
+    "iot-agent-from-automation-to-physical-infrastructure-part-ii",
+    "iot-agent-from-automation-to-physical-infrastructure",
+    "domain-driven-agent-tool-design",
+    "reasoning-scale-knowledge-external",
+    "agent-industrial-internet",
+    "agent-evaluation-proxy-vs-real-outcome",
+    "agent-optimizer-experience-policy",
+    "agent-skill-evolution-pruning",
+    "saas-ecommerce-agent-thinking",
+    "iot-agent-reconstruction",
+    "k8s-to-agent-control-plane"
+  ],
+  "stale": [
+    "from-mes-to-manufacturing-agent-runtime",
+    "fde-agent-opportunity-discovery",
+    "agent-runtime-cognitive-actor",
+    "ai-era-production-consumption-balance",
+    "iot-agent-from-automation-to-physical-infrastructure-part-ii",
+    "iot-agent-from-automation-to-physical-infrastructure",
+    "domain-driven-agent-tool-design",
+    "reasoning-scale-knowledge-external",
+    "agent-industrial-internet",
+    "agent-evaluation-proxy-vs-real-outcome",
+    "agent-optimizer-experience-policy",
+    "agent-skill-evolution-pruning",
+    "saas-ecommerce-agent-thinking",
+    "iot-agent-reconstruction",
+    "k8s-to-agent-control-plane"
+  ],
+  "changed": [],
+  "contested": [],
+  "summary": {
+    "items": 45,
+    "due": 15,
+    "stale": 15,
+    "changed": 0,
+    "contested": 0,
+    "fail": 0
+  },
+  "criteria": "/api/knowledge-criteria.json",
+  "registry": "/api/knowledge.json",
+  "publish": {
+    "url": "https://chengguruchun.github.io/api/knowledge/runs/latest.json"
+  },
+  "error": null
+}
