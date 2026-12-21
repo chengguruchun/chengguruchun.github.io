@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T07:59:07Z",
+  "generated": "2026-12-21T21:25:16Z",
   "items": [
     {
       "id": "agent-as-digital-project-manager",
@@ -1536,6 +1536,22 @@
       },
       "name": "物理学 × 生态学：对复杂系统的一个思考",
       "desc": "物理学看规律，生态学看关系与反馈；综合二者，才能理解 LLM 与多 Agent 如何逼近 Complex System Engineering。"
+    },
+    {
+      "id": "times-2026-12-w4",
+      "type": "Times",
+      "title": "2026-12 Week 4 · Agent 记忆遗忘机制",
+      "excerpt": "近期连续讨论写入、检索与溯源，但都默认记忆只增不减，工程上真正的成本与污染源恰恰是永不遗忘。遗忘机制把TTL、衰减打分与淘汰策略摆上台面，是写入策略之后必须回答的下一问。Generative Agents 与 MemoryBank 提供了可引用的技术源头，话题既有论文支撑又能落到具体实现。",
+      "url": "/times/",
+      "date": "2026-12-22",
+      "tags": [
+        "Times",
+        "Hot Words",
+        "Agent 记忆遗忘机制"
+      ],
+      "markdown": "/content/times/2026-12-w4.md",
+      "period": "2026-12-W4",
+      "word": "Agent 记忆遗忘机制"
     },
     {
       "id": "times-2026-12-w3",

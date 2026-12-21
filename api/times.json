@@ -7,9 +7,20 @@
     "meaning": "Nth 7-day block of the calendar month in Asia/Shanghai (days 1–7 = W1, 8–14 = W2, …). Not an ISO 8601 week number.",
     "timezone": "Asia/Shanghai"
   },
-  "current": "2026-12-W3",
-  "updated": "2026-12-15",
+  "current": "2026-12-W4",
+  "updated": "2026-12-22",
   "issues": [
+    {
+      "id": "times-2026-12-w4",
+      "period": "2026-12-W4",
+      "cadence": "weekly",
+      "word": "Agent 记忆遗忘机制",
+      "title": "2026-12 Week 4 · Agent 记忆遗忘机制",
+      "why": "近期连续讨论写入、检索与溯源，但都默认记忆只增不减，工程上真正的成本与污染源恰恰是永不遗忘。遗忘机制把TTL、衰减打分与淘汰策略摆上台面，是写入策略之后必须回答的下一问。Generative Agents 与 MemoryBank 提供了可引用的技术源头，话题既有论文支撑又能落到具体实现。",
+      "date": "2026-12-22",
+      "url": "/times/",
+      "markdown": "/content/times/2026-12-w4.md"
+    },
     {
       "id": "times-2026-12-w3",
       "period": "2026-12-W3",
@@ -201,5 +212,5 @@
       "slug": "2026-09-w1"
     }
   ],
-  "currentProposalHash": "2ddfec4e50c49f9b"
+  "currentProposalHash": "06be2f642848ecd4"
 }

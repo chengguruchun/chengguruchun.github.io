@@ -1,0 +1,156 @@
+{
+  "runId": "hot-words-2026-12-W4-20261221T212511Z",
+  "period": "2026-12-W4",
+  "phase": "applied",
+  "startedAt": "2026-12-21T21:25:11Z",
+  "finishedAt": "2026-12-21T21:25:16Z",
+  "input": {
+    "currentWord": "Agent 记忆写入策略",
+    "recentHistory": [
+      "2026-12-W3: Agent 记忆写入策略",
+      "2026-12-W2: Agent 记忆检索增强",
+      "2026-12-W1: Agent 记忆溯源",
+      "2026-11-W5: Agent 记忆污染",
+      "2026-11-W4: Agent 记忆架构",
+      "2026-11-W3: Agent 长程任务",
+      "2026-11-W2: Agent 上下文工程",
+      "2026-11-W1: Agent 评测基准"
+    ],
+    "force": false,
+    "mode": "autonomous",
+    "hasFeedback": true,
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
+  },
+  "proposal": {
+    "word": "Agent 记忆遗忘机制",
+    "why": "近期连续讨论写入、检索与溯源，但都默认记忆只增不减，工程上真正的成本与污染源恰恰是永不遗忘。遗忘机制把TTL、衰减打分与淘汰策略摆上台面，是写入策略之后必须回答的下一问。Generative Agents 与 MemoryBank 提供了可引用的技术源头，话题既有论文支撑又能落到具体实现。",
+    "candidates": [
+      {
+        "word": "Agent 记忆压缩",
+        "evidence": [
+          {
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "url": "https://arxiv.org/abs/2310.08560",
+            "sourceType": "paper",
+            "publishedAt": "2023-10-12",
+            "claim": "提出分层记忆与分页式上下文管理，通过摘要/压缩把长期记忆压入有限上下文窗口，是记忆压缩的经典技术源头。"
+          },
+          {
+            "title": "LangGraph Memory: short-term and long-term memory concepts",
+            "url": "https://docs.langchain.com/oss/python/langgraph/memory",
+            "sourceType": "docs",
+            "publishedAt": "2025-06-01",
+            "claim": "官方文档区分短期与长期记忆，并给出摘要与存储的工程实践，可作为压缩策略的实现参照。"
+          }
+        ],
+        "notes": "与写入策略相邻但不等同：聚焦写入后如何压缩以控制上下文成本，可承接近期记忆系列且不重复禁用词。"
+      },
+      {
+        "word": "Agent 记忆遗忘机制",
+        "evidence": [
+          {
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "url": "https://arxiv.org/abs/2304.03442",
+            "sourceType": "paper",
+            "publishedAt": "2023-04-07",
+            "claim": "提出记忆流与重要性/时近性检索打分，隐含遗忘与衰减机制，是遗忘策略的经典讨论起点。"
+          },
+          {
+            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+            "url": "https://arxiv.org/abs/2305.10250",
+            "sourceType": "paper",
+            "publishedAt": "2023-05-17",
+            "claim": "引入基于艾宾浩斯遗忘曲线的记忆更新与遗忘模型，直接对应遗忘机制设计。"
+          }
+        ],
+        "notes": "遗忘是写入与检索之间的必要约束，工程上对应TTL、衰减与淘汰；有明确论文来源。"
+      },
+      {
+        "word": "Agent 记忆一致性",
+        "evidence": [
+          {
+            "title": "Memory in AI Agents: A Survey",
+            "url": "https://arxiv.org/abs/2504.15965",
+            "sourceType": "paper",
+            "publishedAt": "2025-04-22",
+            "claim": "综述梳理记忆的写入、更新与一致性维护问题，指出冲突记忆与陈旧记忆是主要失效模式。"
+          },
+          {
+            "title": "A-MEM: Agentic Memory for LLM Agents",
+            "url": "https://arxiv.org/abs/2502.12110",
+            "sourceType": "paper",
+            "publishedAt": "2025-02-17",
+            "claim": "提出动态记忆组织与记忆间链接更新机制，涉及新旧记忆冲突时的整合与一致性维护。"
+          }
+        ],
+        "notes": "一致性是写入策略的直接下游问题：重复写入、冲突覆盖、陈旧记忆；与禁用词不重合。"
+      },
+      {
+        "word": "Agent 记忆评测",
+        "evidence": [
+          {
+            "title": "LoCoMo: Evaluating Very Long-Term Conversational Memory of LLM Agents",
+            "url": "https://arxiv.org/abs/2402.17753",
+            "sourceType": "paper",
+            "publishedAt": "2024-02-27",
+            "claim": "构建超长对话记忆评测集，覆盖记忆召回与推理，是记忆能力评测的代表性基准。"
+          },
+          {
+            "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+            "url": "https://arxiv.org/abs/2410.10813",
+            "sourceType": "paper",
+            "publishedAt": "2024-10-14",
+            "claim": "提出长期交互记忆的多维评测框架，含信息抽取、多会话推理与时间推理等能力维度。"
+          }
+        ],
+        "notes": "评测维度可反向约束写入策略设计；与2026-11-W1的Agent评测基准有区分，聚焦记忆子域。"
+      },
+      {
+        "word": "Agent 记忆生命周期管理",
+        "evidence": [
+          {
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "url": "https://arxiv.org/abs/2504.19413",
+            "sourceType": "paper",
+            "publishedAt": "2025-04-28",
+            "claim": "提出生产级长期记忆架构，包含提取、更新、合并与删除的记忆生命周期流程，并给出延迟与准确率权衡。"
+          },
+          {
+            "title": "LangMem SDK documentation",
+            "url": "https://langchain-ai.github.io/langmem/",
+            "sourceType": "docs",
+            "publishedAt": "2025-05-01",
+            "claim": "提供记忆提取、更新与搜索的SDK接口，体现记忆从写入到淘汰的工程生命周期。"
+          }
+        ],
+        "notes": "覆盖写入、更新、合并、淘汰全流程，适合作为周度热词的框架性话题；不与禁用词字面重复。"
+      }
+    ],
+    "evidenceCount": 10,
+    "evidenceUrlCount": 10
+  },
+  "gates": {
+    "schema": "pass",
+    "duplicate": "pass",
+    "editorial": "pass",
+    "evidence": "pass",
+    "relevance": "pass",
+    "consistency": "pass"
+  },
+  "apply": {
+    "changedFiles": [
+      "times/index.html",
+      "content/times/2026-12-w4.md",
+      "api/times.json",
+      "content/index.json",
+      "api/catalog.json"
+    ],
+    "consistency": {
+      "ok": true,
+      "errors": [],
+      "gate": "pass"
+    }
+  },
+  "publish": {},
+  "error": null
+}
