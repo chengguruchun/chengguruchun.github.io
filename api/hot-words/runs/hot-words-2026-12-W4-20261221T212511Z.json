@@ -1,9 +1,9 @@
 {
   "runId": "hot-words-2026-12-W4-20261221T212511Z",
   "period": "2026-12-W4",
-  "phase": "applied",
+  "phase": "published",
   "startedAt": "2026-12-21T21:25:11Z",
-  "finishedAt": "2026-12-21T21:25:16Z",
+  "finishedAt": "2026-12-21T21:25:19Z",
   "input": {
     "currentWord": "Agent 记忆写入策略",
     "recentHistory": [
@@ -151,6 +151,11 @@
       "gate": "pass"
     }
   },
-  "publish": {},
+  "publish": {
+    "commit": "d1b20a8a8b3ae2081b7502edc2c06e7f8aad9ef3",
+    "url": "https://chengguruchun.github.io/times/",
+    "mode": "autonomous",
+    "periodScheme": "YYYY-MM-WN month block, not ISO week"
+  },
   "error": null
 }

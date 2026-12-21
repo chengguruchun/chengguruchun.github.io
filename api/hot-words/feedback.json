@@ -1,6 +1,6 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-21T21:25:17Z",
+  "generated": "2026-12-21T21:25:19Z",
   "period": "2026-12-W4",
   "word": "Agent 记忆遗忘机制",
   "signals": {
@@ -25,7 +25,7 @@
   },
   "lastRun": {
     "runId": "hot-words-2026-12-W4-20261221T212511Z",
-    "phase": "applied",
+    "phase": "published",
     "gates": {
       "schema": "pass",
       "duplicate": "pass",
@@ -35,7 +35,12 @@
       "consistency": "pass"
     },
     "evidenceCount": 10,
-    "publish": {},
+    "publish": {
+      "commit": "d1b20a8a8b3ae2081b7502edc2c06e7f8aad9ef3",
+      "url": "https://chengguruchun.github.io/times/",
+      "mode": "autonomous",
+      "periodScheme": "YYYY-MM-WN month block, not ISO week"
+    },
     "error": null
   },
   "learnHints": {
@@ -78,9 +83,9 @@
     {
       "runId": "hot-words-2026-12-W4-20261221T212511Z",
       "period": "2026-12-W4",
-      "phase": "applied",
+      "phase": "published",
       "word": "Agent 记忆遗忘机制",
-      "finishedAt": "2026-12-21T21:25:16Z",
+      "finishedAt": "2026-12-21T21:25:19Z",
       "path": "/api/hot-words/runs/hot-words-2026-12-W4-20261221T212511Z.json"
     },
     {
