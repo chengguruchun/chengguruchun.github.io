@@ -1,10 +1,10 @@
 {
-  "runId": "agent-native-2026-12-W3-20261220T072734Z",
-  "period": "2026-12-W3",
+  "runId": "agent-native-2026-12-W4-20261227T080123Z",
+  "period": "2026-12-W4",
   "phase": "checked",
   "verdict": "agent-native",
-  "startedAt": "2026-12-20T07:27:34Z",
-  "finishedAt": "2026-12-20T07:27:35Z",
+  "startedAt": "2026-12-27T08:01:23Z",
+  "finishedAt": "2026-12-27T08:01:25Z",
   "input": {
     "live": true,
     "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
