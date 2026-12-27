@@ -1,13 +1,13 @@
 {
-  "runId": "knowledge-2026-12-W3-20261220T075903Z",
-  "period": "2026-12-W3",
+  "runId": "knowledge-2026-12-W4-20261227T084356Z",
+  "period": "2026-12-W4",
   "phase": "needs_review",
   "verdict": "needs_review",
-  "startedAt": "2026-12-20T07:59:05Z",
-  "finishedAt": "2026-12-20T07:59:05Z",
+  "startedAt": "2026-12-27T08:43:58Z",
+  "finishedAt": "2026-12-27T08:43:58Z",
   "input": {
     "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week",
-    "as_of": "2026-12-20"
+    "as_of": "2026-12-27"
   },
   "gates": {
     "surfaces": "pass",
@@ -45,11 +45,14 @@
       "gate": "due",
       "ok": false,
       "hard": false,
-      "detail": "15 item(s) need review"
+      "detail": "18 item(s) need review"
     }
   ],
   "due": [
+    "transformer-from-attention-to-decoder-only",
+    "spring-dubbo-deepseek-harness-runtime",
     "from-mes-to-manufacturing-agent-runtime",
+    "from-llm-to-agent-runtime",
     "fde-agent-opportunity-discovery",
     "agent-runtime-cognitive-actor",
     "ai-era-production-consumption-balance",
@@ -66,7 +69,10 @@
     "k8s-to-agent-control-plane"
   ],
   "stale": [
+    "transformer-from-attention-to-decoder-only",
+    "spring-dubbo-deepseek-harness-runtime",
     "from-mes-to-manufacturing-agent-runtime",
+    "from-llm-to-agent-runtime",
     "fde-agent-opportunity-discovery",
     "agent-runtime-cognitive-actor",
     "ai-era-production-consumption-balance",
@@ -86,8 +92,8 @@
   "contested": [],
   "summary": {
     "items": 45,
-    "due": 15,
-    "stale": 15,
+    "due": 18,
+    "stale": 18,
     "changed": 0,
     "contested": 0,
     "fail": 0
