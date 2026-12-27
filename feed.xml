@@ -5,8 +5,16 @@
     <link>https://chengguruchun.github.io/</link>
     <description>chengguruchun · Blog for Agents · 知识博客（文章 / Diverse Lab 等有日期条目）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://chengguruchun.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026-12 Week 4 · Agent 记忆遗忘机制</title>
+      <link>https://chengguruchun.github.io/times/</link>
+      <guid isPermaLink="true">https://chengguruchun.github.io/times/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Times</category>
+      <description>近期连续讨论写入、检索与溯源，但都默认记忆只增不减，工程上真正的成本与污染源恰恰是永不遗忘。遗忘机制把TTL、衰减打分与淘汰策略摆上台面，是写入策略之后必须回答的下一问。Generative Agents 与 MemoryBank 提供了可引用的技术源头，话题既有论文支撑又能落到具体实现。</description>
+    </item>
     <item>
       <title>2026-12 Week 3 · Agent 记忆写入策略</title>
       <link>https://chengguruchun.github.io/times/</link>

@@ -363,11 +363,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/transformer-from-attention-to-decoder-only.md",
       "content": "/content/articles/transformer-from-attention-to-decoder-only.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-21",
         "next_review": "2026-12-20",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -396,11 +396,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/spring-dubbo-deepseek-harness-runtime.md",
       "content": "/content/articles/spring-dubbo-deepseek-harness-runtime.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-21",
         "next_review": "2026-12-20",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -463,11 +463,11 @@
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/from-llm-to-agent-runtime.md",
       "content": "/content/articles/from-llm-to-agent-runtime.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-21",
         "next_review": "2026-12-20",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,

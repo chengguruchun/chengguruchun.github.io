@@ -1,7 +1,7 @@
 {
   "name": "AI Knowledge Lab · Knowledge registry",
-  "generated": "2026-12-20T07:59:07Z",
-  "as_of": "2026-12-20",
+  "generated": "2026-12-27T08:05:02Z",
+  "as_of": "2026-12-27",
   "criteria": "/api/knowledge-criteria.json",
   "criteria_version": "2026-09-16.2",
   "loop": "/KNOWLEDGE_LOOP.md",
@@ -9,14 +9,17 @@
     "Times"
   ],
   "counts": {
-    "fresh": 30,
-    "stale": 15,
+    "fresh": 27,
+    "stale": 18,
     "changed": 0,
     "contested": 0,
     "archived": 0
   },
   "due": [
+    "transformer-from-attention-to-decoder-only",
+    "spring-dubbo-deepseek-harness-runtime",
     "from-mes-to-manufacturing-agent-runtime",
+    "from-llm-to-agent-runtime",
     "fde-agent-opportunity-discovery",
     "agent-runtime-cognitive-actor",
     "ai-era-production-consumption-balance",
@@ -625,11 +628,11 @@
       "published_date": "2026-09-21",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/transformer-from-attention-to-decoder-only.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-21",
         "next_review": "2026-12-20",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -683,11 +686,11 @@
       "published_date": "2026-09-21",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/spring-dubbo-deepseek-harness-runtime.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-21",
         "next_review": "2026-12-20",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
@@ -742,11 +745,11 @@
       "published_date": "2026-09-21",
       "history_url": "https://github.com/chengguruchun/chengguruchun.github.io/commits/main/content/articles/from-llm-to-agent-runtime.md",
       "knowledge": {
-        "status": "fresh",
+        "status": "stale",
         "last_verified": "2026-09-21",
         "next_review": "2026-12-20",
         "cadence_days": 90,
-        "due": false,
+        "due": true,
         "sticky": false,
         "source": {
           "frontmatter": true,
