@@ -1,6 +1,6 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-21T21:25:19Z",
+  "generated": "2026-12-28T07:47:27Z",
   "period": "2026-12-W4",
   "word": "Agent 记忆遗忘机制",
   "signals": {
@@ -24,24 +24,19 @@
     }
   },
   "lastRun": {
-    "runId": "hot-words-2026-12-W4-20261221T212511Z",
-    "phase": "published",
+    "runId": "hot-words-2026-12-W4-20261228T074727Z",
+    "phase": "skipped",
     "gates": {
-      "schema": "pass",
+      "schema": "skip",
       "duplicate": "pass",
-      "editorial": "pass",
-      "evidence": "pass",
-      "relevance": "pass",
-      "consistency": "pass"
+      "editorial": "skip",
+      "evidence": "skip",
+      "relevance": "skip",
+      "consistency": "skip"
     },
-    "evidenceCount": 10,
-    "publish": {
-      "commit": "d1b20a8a8b3ae2081b7502edc2c06e7f8aad9ef3",
-      "url": "https://chengguruchun.github.io/times/",
-      "mode": "autonomous",
-      "periodScheme": "YYYY-MM-WN month block, not ISO week"
-    },
-    "error": null
+    "evidenceCount": 0,
+    "publish": {},
+    "error": "Period 2026-12-W4 already published (Agent 记忆遗忘机制); skip apply/push (pass force=true to override)"
   },
   "learnHints": {
     "recentWords": [
@@ -54,32 +49,19 @@
       "2026-11-W3: Agent 长程任务",
       "2026-11-W2: Agent 上下文工程"
     ],
-    "rejectedCandidates": [
-      {
-        "word": "Agent 记忆压缩",
-        "reason": "not_chosen",
-        "notes": "与写入策略相邻但不等同：聚焦写入后如何压缩以控制上下文成本，可承接近期记忆系列且不重复禁用词。"
-      },
-      {
-        "word": "Agent 记忆一致性",
-        "reason": "not_chosen",
-        "notes": "一致性是写入策略的直接下游问题：重复写入、冲突覆盖、陈旧记忆；与禁用词不重合。"
-      },
-      {
-        "word": "Agent 记忆评测",
-        "reason": "not_chosen",
-        "notes": "评测维度可反向约束写入策略设计；与2026-11-W1的Agent评测基准有区分，聚焦记忆子域。"
-      },
-      {
-        "word": "Agent 记忆生命周期管理",
-        "reason": "not_chosen",
-        "notes": "覆盖写入、更新、合并、淘汰全流程，适合作为周度热词的框架性话题；不与禁用词字面重复。"
-      }
-    ],
-    "prefer": "优先选能落到本站软件 / 系统 / Agent 主线的词，并带至少一条可点开的 https 证据。",
-    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 记忆压缩、Agent 记忆一致性、Agent 记忆评测、Agent 记忆生命周期管理。"
+    "rejectedCandidates": [],
+    "prefer": "下一轮务必补齐结构化证据（title/url/claim）；先有来源，再谈热度。",
+    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。"
   },
   "recentRuns": [
+    {
+      "runId": "hot-words-2026-12-W4-20261228T074727Z",
+      "period": "2026-12-W4",
+      "phase": "skipped",
+      "word": "Agent 记忆遗忘机制",
+      "finishedAt": "2026-12-28T07:47:27Z",
+      "path": "/api/hot-words/runs/hot-words-2026-12-W4-20261228T074727Z.json"
+    },
     {
       "runId": "hot-words-2026-12-W4-20261221T212511Z",
       "period": "2026-12-W4",
@@ -151,14 +133,6 @@
       "word": "Agent 记忆架构",
       "finishedAt": "2026-11-23T08:38:20Z",
       "path": "/api/hot-words/runs/hot-words-2026-11-W4-20261123T083808Z.json"
-    },
-    {
-      "runId": "hot-words-2026-11-W3-20261116T224238Z",
-      "period": "2026-11-W3",
-      "phase": "skipped",
-      "word": "Agent 长程任务",
-      "finishedAt": "2026-11-16T22:42:38Z",
-      "path": "/api/hot-words/runs/hot-words-2026-11-W3-20261116T224238Z.json"
     }
   ],
   "endpoints": {

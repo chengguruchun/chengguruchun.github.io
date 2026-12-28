@@ -1,0 +1,41 @@
+{
+  "runId": "hot-words-2026-12-W4-20261228T074727Z",
+  "period": "2026-12-W4",
+  "phase": "skipped",
+  "startedAt": "2026-12-28T07:47:27Z",
+  "finishedAt": "2026-12-28T07:47:27Z",
+  "input": {
+    "currentWord": "Agent 记忆遗忘机制",
+    "recentHistory": [
+      "2026-12-W4: Agent 记忆遗忘机制",
+      "2026-12-W3: Agent 记忆写入策略",
+      "2026-12-W2: Agent 记忆检索增强",
+      "2026-12-W1: Agent 记忆溯源",
+      "2026-11-W5: Agent 记忆污染",
+      "2026-11-W4: Agent 记忆架构",
+      "2026-11-W3: Agent 长程任务",
+      "2026-11-W2: Agent 上下文工程"
+    ],
+    "force": false,
+    "mode": "autonomous",
+    "hasFeedback": true,
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
+  },
+  "proposal": {
+    "word": "Agent 记忆遗忘机制",
+    "candidates": [],
+    "evidenceCount": 0,
+    "why": ""
+  },
+  "gates": {
+    "schema": "skip",
+    "duplicate": "pass",
+    "editorial": "skip",
+    "evidence": "skip",
+    "relevance": "skip",
+    "consistency": "skip"
+  },
+  "apply": {},
+  "publish": {},
+  "error": "Period 2026-12-W4 already published (Agent 记忆遗忘机制); skip apply/push (pass force=true to override)"
+}
