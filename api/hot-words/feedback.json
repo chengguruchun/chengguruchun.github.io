@@ -1,6 +1,6 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-28T23:10:20Z",
+  "generated": "2026-12-28T23:10:22Z",
   "period": "2026-12-W5",
   "word": "Agent 记忆压缩",
   "signals": {
@@ -25,7 +25,7 @@
   },
   "lastRun": {
     "runId": "hot-words-2026-12-W5-20261228T231013Z",
-    "phase": "applied",
+    "phase": "published",
     "gates": {
       "schema": "pass",
       "duplicate": "pass",
@@ -35,7 +35,12 @@
       "consistency": "pass"
     },
     "evidenceCount": 15,
-    "publish": {},
+    "publish": {
+      "commit": "eb8e01b49f82e505d9a2191da7f17309c3580d9e",
+      "url": "https://chengguruchun.github.io/times/",
+      "mode": "autonomous",
+      "periodScheme": "YYYY-MM-WN month block, not ISO week"
+    },
     "error": null
   },
   "learnHints": {
@@ -78,9 +83,9 @@
     {
       "runId": "hot-words-2026-12-W5-20261228T231013Z",
       "period": "2026-12-W5",
-      "phase": "applied",
+      "phase": "published",
       "word": "Agent 记忆压缩",
-      "finishedAt": "2026-12-28T23:10:20Z",
+      "finishedAt": "2026-12-28T23:10:22Z",
       "path": "/api/hot-words/runs/hot-words-2026-12-W5-20261228T231013Z.json"
     },
     {
