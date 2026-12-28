@@ -1,7 +1,15 @@
 {
   "name": "Hot Words run index",
-  "generated": "2026-12-28T07:47:27Z",
+  "generated": "2026-12-28T23:10:20Z",
   "items": [
+    {
+      "runId": "hot-words-2026-12-W5-20261228T231013Z",
+      "period": "2026-12-W5",
+      "phase": "applied",
+      "word": "Agent 记忆压缩",
+      "finishedAt": "2026-12-28T23:10:20Z",
+      "path": "/api/hot-words/runs/hot-words-2026-12-W5-20261228T231013Z.json"
+    },
     {
       "runId": "hot-words-2026-12-W4-20261228T074727Z",
       "period": "2026-12-W4",

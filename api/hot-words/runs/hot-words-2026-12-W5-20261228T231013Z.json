@@ -1,0 +1,191 @@
+{
+  "runId": "hot-words-2026-12-W5-20261228T231013Z",
+  "period": "2026-12-W5",
+  "phase": "applied",
+  "startedAt": "2026-12-28T23:10:13Z",
+  "finishedAt": "2026-12-28T23:10:20Z",
+  "input": {
+    "currentWord": "Agent 记忆遗忘机制",
+    "recentHistory": [
+      "2026-12-W4: Agent 记忆遗忘机制",
+      "2026-12-W3: Agent 记忆写入策略",
+      "2026-12-W2: Agent 记忆检索增强",
+      "2026-12-W1: Agent 记忆溯源",
+      "2026-11-W5: Agent 记忆污染",
+      "2026-11-W4: Agent 记忆架构",
+      "2026-11-W3: Agent 长程任务",
+      "2026-11-W2: Agent 上下文工程"
+    ],
+    "force": false,
+    "mode": "autonomous",
+    "hasFeedback": true,
+    "periodScheme": "YYYY-MM-WN = Nth 7-day block of the calendar month (Asia/Shanghai), not ISO week"
+  },
+  "proposal": {
+    "word": "Agent 记忆压缩",
+    "why": "连续四周的记忆主题已从写入、检索、溯源走到遗忘，下一步的工程焦点自然落在“如何在有限上下文里保留有效记忆”。记忆压缩把遗忘从被动丢弃变成主动摘要与分层换入换出，既有 MemGPT、Mem0 等系统级证据，也对应 LangGraph 官方文档中的分层记忆实践，热度与可写性都足够。",
+    "candidates": [
+      {
+        "word": "Agent 记忆压缩",
+        "evidence": [
+          {
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "url": "https://arxiv.org/abs/2310.08560",
+            "sourceType": "paper",
+            "publishedAt": "2023-10-12",
+            "claim": "提出分层记忆与分页式上下文管理，在上下文窗口受限时对历史记忆做摘要压缩与换入换出，是记忆压缩的早期系统化方案。"
+          },
+          {
+            "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+            "url": "https://arxiv.org/abs/2504.19413",
+            "sourceType": "paper",
+            "publishedAt": "2025-04-28",
+            "claim": "通过提取-更新-合并流程维护紧凑记忆表示，报告在长对话中相对全量上下文降低 token 消耗并提升任务准确率。"
+          },
+          {
+            "title": "LangGraph Memory Concepts",
+            "url": "https://langchain-ai.github.io/langgraph/concepts/memory/",
+            "sourceType": "docs",
+            "publishedAt": "2025-06-01",
+            "claim": "官方文档给出短期记忆摘要与长期记忆存储的分层设计，说明压缩是控制上下文成本与保持连贯性的常规工程手段。"
+          }
+        ],
+        "notes": "与已选词不重复，聚焦压缩/摘要这一独立工程动作，证据链完整。"
+      },
+      {
+        "word": "Agent 上下文压缩",
+        "evidence": [
+          {
+            "title": "LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models",
+            "url": "https://arxiv.org/abs/2310.05736",
+            "sourceType": "paper",
+            "publishedAt": "2023-10-09",
+            "claim": "提出基于小模型的提示词压缩方法，在保持任务性能的同时显著缩短输入长度，为上下文压缩提供可复现基线。"
+          },
+          {
+            "title": "LongLLMLingua: Improving KV-cache and Long-context Efficiency",
+            "url": "https://arxiv.org/abs/2310.06839",
+            "sourceType": "paper",
+            "publishedAt": "2023-10-10",
+            "claim": "面向长上下文场景的压缩与重排策略，报告在长文档问答中降低 token 成本并提升准确率。"
+          },
+          {
+            "title": "Anthropic: Effective context engineering for AI agents",
+            "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+            "sourceType": "blog",
+            "publishedAt": "2025-09-29",
+            "claim": "将上下文视为有限预算资源，强调通过压缩、摘要与选择性保留来管理 agent 长程运行中的上下文膨胀。"
+          }
+        ],
+        "notes": "偏推理侧压缩，与记忆压缩可并列但角度不同；需注意与 2026-11-W2 上下文工程区分。"
+      },
+      {
+        "word": "Agent 记忆冲突消解",
+        "evidence": [
+          {
+            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+            "url": "https://arxiv.org/abs/2305.10250",
+            "sourceType": "paper",
+            "publishedAt": "2023-05-17",
+            "claim": "引入记忆更新与遗忘曲线机制，处理新旧记忆之间的权重衰减与覆盖，属于记忆冲突处理的早期工作。"
+          },
+          {
+            "title": "A-MEM: Agentic Memory for LLM Agents",
+            "url": "https://arxiv.org/abs/2502.12110",
+            "sourceType": "paper",
+            "publishedAt": "2025-02-17",
+            "claim": "提出动态记忆网络，在新记忆写入时进行链接与更新，缓解旧记忆与新事实之间的矛盾。"
+          },
+          {
+            "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+            "url": "https://arxiv.org/abs/2501.13956",
+            "sourceType": "paper",
+            "publishedAt": "2025-01-23",
+            "claim": "用带时间戳的知识图谱表达事实有效期，从而在检索时消解相互冲突的记忆条目。"
+          }
+        ],
+        "notes": "承接记忆污染但聚焦冲突判定与消解，不与禁用词重复。"
+      },
+      {
+        "word": "Agent 记忆衰减",
+        "evidence": [
+          {
+            "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+            "url": "https://arxiv.org/abs/2305.10250",
+            "sourceType": "paper",
+            "publishedAt": "2023-05-17",
+            "claim": "借鉴艾宾浩斯遗忘曲线对记忆强度做时间衰减，按访问频率与时间决定记忆保留强度。"
+          },
+          {
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "url": "https://arxiv.org/abs/2304.03442",
+            "sourceType": "paper",
+            "publishedAt": "2023-04-07",
+            "claim": "记忆流中的每条记录带重要性、时效性评分，检索时按时间衰减加权，是衰减机制的经典实现。"
+          },
+          {
+            "title": "LangMem SDK Overview",
+            "url": "https://langchain-ai.github.io/langmem/",
+            "sourceType": "docs",
+            "publishedAt": "2025-05-01",
+            "claim": "提供记忆管理原语，支持对长期记忆做更新、去重与优先级维护，可用于实现衰减式淘汰策略。"
+          }
+        ],
+        "notes": "衰减是遗忘的工程化近邻，但强调可调参数与评分函数，与禁用词的字面重复风险需在标题措辞上规避。"
+      },
+      {
+        "word": "Agent 记忆一致性",
+        "evidence": [
+          {
+            "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+            "url": "https://arxiv.org/abs/2501.13956",
+            "sourceType": "paper",
+            "publishedAt": "2025-01-23",
+            "claim": "通过时序知识图谱维护事实的时间有效性，保证多轮交互后记忆状态的一致与可追溯。"
+          },
+          {
+            "title": "MemGPT: Towards LLMs as Operating Systems",
+            "url": "https://arxiv.org/abs/2310.08560",
+            "sourceType": "paper",
+            "publishedAt": "2023-10-12",
+            "claim": "分层记忆架构中主上下文与外部存储需保持一致视图，涉及换入换出时的一致性维护。"
+          },
+          {
+            "title": "A-MEM: Agentic Memory for LLM Agents",
+            "url": "https://arxiv.org/abs/2502.12110",
+            "sourceType": "paper",
+            "publishedAt": "2025-02-17",
+            "claim": "记忆条目之间的动态链接与更新需保证图结构一致，避免检索到过期或矛盾信息。"
+          }
+        ],
+        "notes": "偏系统正确性视角，适合作为记忆主题的收束词，但热度证据略偏学术。"
+      }
+    ],
+    "evidenceCount": 15,
+    "evidenceUrlCount": 15
+  },
+  "gates": {
+    "schema": "pass",
+    "duplicate": "pass",
+    "editorial": "pass",
+    "evidence": "pass",
+    "relevance": "pass",
+    "consistency": "pass"
+  },
+  "apply": {
+    "changedFiles": [
+      "times/index.html",
+      "content/times/2026-12-w5.md",
+      "api/times.json",
+      "content/index.json",
+      "api/catalog.json"
+    ],
+    "consistency": {
+      "ok": true,
+      "errors": [],
+      "gate": "pass"
+    }
+  },
+  "publish": {},
+  "error": null
+}

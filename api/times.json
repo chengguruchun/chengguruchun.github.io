@@ -7,9 +7,20 @@
     "meaning": "Nth 7-day block of the calendar month in Asia/Shanghai (days 1–7 = W1, 8–14 = W2, …). Not an ISO 8601 week number.",
     "timezone": "Asia/Shanghai"
   },
-  "current": "2026-12-W4",
-  "updated": "2026-12-22",
+  "current": "2026-12-W5",
+  "updated": "2026-12-29",
   "issues": [
+    {
+      "id": "times-2026-12-w5",
+      "period": "2026-12-W5",
+      "cadence": "weekly",
+      "word": "Agent 记忆压缩",
+      "title": "2026-12 Week 5 · Agent 记忆压缩",
+      "why": "连续四周的记忆主题已从写入、检索、溯源走到遗忘，下一步的工程焦点自然落在“如何在有限上下文里保留有效记忆”。记忆压缩把遗忘从被动丢弃变成主动摘要与分层换入换出，既有 MemGPT、Mem0 等系统级证据，也对应 LangGraph 官方文档中的分层记忆实践，热度与可写性都足够。",
+      "date": "2026-12-29",
+      "url": "/times/",
+      "markdown": "/content/times/2026-12-w5.md"
+    },
     {
       "id": "times-2026-12-w4",
       "period": "2026-12-W4",
@@ -212,5 +223,5 @@
       "slug": "2026-09-w1"
     }
   ],
-  "currentProposalHash": "06be2f642848ecd4"
+  "currentProposalHash": "92affddebe6ec4fa"
 }

@@ -1,8 +1,8 @@
 {
   "name": "Hot Words feedback",
-  "generated": "2026-12-28T07:47:27Z",
-  "period": "2026-12-W4",
-  "word": "Agent 记忆遗忘机制",
+  "generated": "2026-12-28T23:10:20Z",
+  "period": "2026-12-W5",
+  "word": "Agent 记忆压缩",
   "signals": {
     "visits": {
       "site": null,
@@ -24,36 +24,65 @@
     }
   },
   "lastRun": {
-    "runId": "hot-words-2026-12-W4-20261228T074727Z",
-    "phase": "skipped",
+    "runId": "hot-words-2026-12-W5-20261228T231013Z",
+    "phase": "applied",
     "gates": {
-      "schema": "skip",
+      "schema": "pass",
       "duplicate": "pass",
-      "editorial": "skip",
-      "evidence": "skip",
-      "relevance": "skip",
-      "consistency": "skip"
+      "editorial": "pass",
+      "evidence": "pass",
+      "relevance": "pass",
+      "consistency": "pass"
     },
-    "evidenceCount": 0,
+    "evidenceCount": 15,
     "publish": {},
-    "error": "Period 2026-12-W4 already published (Agent 记忆遗忘机制); skip apply/push (pass force=true to override)"
+    "error": null
   },
   "learnHints": {
     "recentWords": [
+      "2026-12-W5: Agent 记忆压缩",
       "2026-12-W4: Agent 记忆遗忘机制",
       "2026-12-W3: Agent 记忆写入策略",
       "2026-12-W2: Agent 记忆检索增强",
       "2026-12-W1: Agent 记忆溯源",
       "2026-11-W5: Agent 记忆污染",
       "2026-11-W4: Agent 记忆架构",
-      "2026-11-W3: Agent 长程任务",
-      "2026-11-W2: Agent 上下文工程"
+      "2026-11-W3: Agent 长程任务"
     ],
-    "rejectedCandidates": [],
-    "prefer": "下一轮务必补齐结构化证据（title/url/claim）；先有来源，再谈热度。",
-    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。"
+    "rejectedCandidates": [
+      {
+        "word": "Agent 上下文压缩",
+        "reason": "not_chosen",
+        "notes": "偏推理侧压缩，与记忆压缩可并列但角度不同；需注意与 2026-11-W2 上下文工程区分。"
+      },
+      {
+        "word": "Agent 记忆冲突消解",
+        "reason": "not_chosen",
+        "notes": "承接记忆污染但聚焦冲突判定与消解，不与禁用词重复。"
+      },
+      {
+        "word": "Agent 记忆衰减",
+        "reason": "not_chosen",
+        "notes": "衰减是遗忘的工程化近邻，但强调可调参数与评分函数，与禁用词的字面重复风险需在标题措辞上规避。"
+      },
+      {
+        "word": "Agent 记忆一致性",
+        "reason": "not_chosen",
+        "notes": "偏系统正确性视角，适合作为记忆主题的收束词，但热度证据略偏学术。"
+      }
+    ],
+    "prefer": "优先选能落到本站软件 / 系统 / Agent 主线的词，并带至少一条可点开的 https 证据。",
+    "avoid": "回避与当前词重复、口号化、以及只有空泛描述没有来源的词。 最近未入选：Agent 上下文压缩、Agent 记忆冲突消解、Agent 记忆衰减、Agent 记忆一致性。"
   },
   "recentRuns": [
+    {
+      "runId": "hot-words-2026-12-W5-20261228T231013Z",
+      "period": "2026-12-W5",
+      "phase": "applied",
+      "word": "Agent 记忆压缩",
+      "finishedAt": "2026-12-28T23:10:20Z",
+      "path": "/api/hot-words/runs/hot-words-2026-12-W5-20261228T231013Z.json"
+    },
     {
       "runId": "hot-words-2026-12-W4-20261228T074727Z",
       "period": "2026-12-W4",
@@ -125,14 +154,6 @@
       "word": "Agent 记忆架构",
       "finishedAt": "2026-11-24T00:33:25Z",
       "path": "/api/hot-words/runs/hot-words-2026-11-W4-20261124T003325Z.json"
-    },
-    {
-      "runId": "hot-words-2026-11-W4-20261123T083808Z",
-      "period": "2026-11-W4",
-      "phase": "published",
-      "word": "Agent 记忆架构",
-      "finishedAt": "2026-11-23T08:38:20Z",
-      "path": "/api/hot-words/runs/hot-words-2026-11-W4-20261123T083808Z.json"
     }
   ],
   "endpoints": {
